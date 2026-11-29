@@ -1,0 +1,1 @@
+PASS W BIN CHR0 original playback; matching ch01 model; original frame count/loop; exact world bone matrices at frames 1,20,50; timed playback frame=140

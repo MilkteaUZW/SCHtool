@@ -1,0 +1,4 @@
+using System;using System.IO;using System.Linq;
+namespace SCHtool {class MotCorpus {
+ static int Main(string[] args){int files=0,clips=0,tracks=0,empty=0;string current="";try{foreach(string path in Directory.EnumerateFiles(args[0],"*.fpk",SearchOption.AllDirectories)){var archive=FpkArchive.Parse(File.ReadAllBytes(path));foreach(var member in archive.Entries.Where(e=>e.Name.EndsWith(".mot",StringComparison.OrdinalIgnoreCase))){current=path+":"+member.Name;if(member.RawSize==0){empty++;continue;}var motion=MotMotion.Parse(member.Read());files++;clips+=motion.Clips.Count;tracks+=motion.Clips.Sum(c=>c.Tracks.Count);}}Console.WriteLine("PASS MOT files="+files+" clips="+clips+" tracks="+tracks+" empty="+empty);return 0;}catch(Exception ex){Console.Error.WriteLine(current+": "+ex);return 1;}}
+}}

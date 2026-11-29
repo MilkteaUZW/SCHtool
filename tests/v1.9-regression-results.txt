@@ -1,0 +1,5 @@
+FPK OK: chrsel-expansion-staging\iso-source-fst\files\fpack\2d\chrsel\0000.fpk (11 members)
+PASS: 83 checks. Artifacts: C:\Users\user\AppData\Local\Temp\SCHtool-tests-0b587e38ed574cf79b5000feabee6a04
+PASS MOT/SCHM archive and timeline checks=7933
+PASS 67 Dragon Knight MOT, bone mapping, anatomical scale, CHR0 export/reopen, SCHM/MOT world pose roundtrip checks
+PASS MOT regression checks=44 (SCH IDs, numbered weapons, centimetre/rest-basis translation, Euler radians, direction-roll Euler interpolation, gimbal poles)

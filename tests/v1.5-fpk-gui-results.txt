@@ -1,0 +1,1 @@
+PASS title=SCHtool 1.5 - C:\Users\user\Documents\VScode\chrsel-expansion-staging\iso-source-fst\files\fpack\2d\chrsel\0000.fpk members=11 texture=chrsel_ACL00; GUI edit/save=PASS; close clean/cancel/save-failure/save/discard=PASS; embedded icon=PASS; output=C:\Users\user\AppData\Local\Temp\SCHtool-gui-8a8b8d40ef8d4dfb953e4e643bc6ad55.fpk

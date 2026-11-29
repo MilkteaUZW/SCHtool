@@ -1,0 +1,4 @@
+using System;using System.IO;using System.Linq;
+namespace SCHtool {class ProfileCatalogTests {
+ static int Main(string[] args){int files=0,clips=0;try{var expected=(MotionGame)Enum.Parse(typeof(MotionGame),args[1]);foreach(string path in Directory.EnumerateFiles(args[0],"*.fpk",SearchOption.AllDirectories))foreach(var entry in FpkArchive.Parse(File.ReadAllBytes(path)).Entries.Where(e=>e.Name.EndsWith(".mot",StringComparison.OrdinalIgnoreCase)&&e.RawSize>0)){byte[] bytes=entry.Read();var archive=MotArchive.Parse(bytes);if(archive.Game!=expected||archive.Entries.Any(e=>e.Read().Game!=expected))throw new Exception("Profile mismatch "+path+":"+entry.Name);if(!archive.Build().SequenceEqual(bytes))throw new Exception("No-op differs");files++;clips+=archive.Entries.Count;}Console.WriteLine("PASS profile catalog "+expected+" MOT="+files+" clips="+clips+" no-op exact");return 0;}catch(Exception ex){Console.Error.WriteLine(ex);return 1;}}
+}}

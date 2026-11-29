@@ -1,0 +1,1 @@
+﻿PASS sound checks=4285 SEQ files=148 sound commands=33804 dynamic=6540 stock-silent=13 muted-SEQs=142 BRSAR=5583 auto-BRSAR(Riivolution+disc layouts); mute/unmute ID-operand-only edits with one-step undo, minimal edits/undo/reopen, weak attack frame+voice mapping, real PCM decode, WAVE/STRM redirect save/reopen, names+BRSTM metadata restored, IDs/names/inputs preserved

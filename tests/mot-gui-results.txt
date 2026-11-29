@@ -1,0 +1,1 @@
+PASS MOT clips=52 native CHR selection, frame slider, changing bone matrices and timed playback frame=123PASS SCHtool 1.2.1 smoke process exit code=0

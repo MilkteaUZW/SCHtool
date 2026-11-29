@@ -1,0 +1,17 @@
+[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D04B2346BA504B9707B3CC99C91536E6225FB4BBB0087A494900B8471CD32EAA",
+        "Path":  "C:\\Users\\user\\Documents\\VScode\\SCHtool\\dist-thai\\SCHtool.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "179FE7EBF443199E55FDF8E315CE32844602704D5AD5EAFB56E99ED91A0B0DFB",
+        "Path":  "C:\\Users\\user\\Documents\\VScode\\SCHtool\\SCHtool-1.4-Thai.zip"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0102438955AADEF815DB0992092E64F825A54E75B871224C50DEBB6EDA07A267",
+        "Path":  "C:\\Users\\user\\Documents\\VScode\\SCHtool\\SCHtool-v1.4-Thai.zip"
+    }
+]

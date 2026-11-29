@@ -1,0 +1,8 @@
+PASS MOT/SCHM archive and timeline checks=7933
+PASS native MOT/SCHM ResourceNode checks=15
+PASS saved SCHM / capture / speed world-pose checks=1548 maxError=4.4703483581543E-07
+PASS saved SCHM / capture / speed world-pose checks=2196 maxError=2.98023223876953E-07
+PASS MOT regression checks=44 (SCH IDs, numbered weapons, centimetre/rest-basis translation, Euler radians, direction-roll Euler interpolation, gimbal poles)
+PASS raw MOT/SCHM corpus files=1158 entries=32606 empty=3 (all entries extracted, validated, no-op MOT byte-exact)
+PASS native FPK tree corpus files=708 members=8152 rawBytes=729572625 checksums=708/708; byte-exact after nested MOT/SCHM population
+PASS existing FPK regression checks=83

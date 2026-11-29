@@ -1,0 +1,2 @@
+PASS 67 Dragon Knight MOT, bone mapping, anatomical scale, CHR0 export/reopen, SCHM/MOT world pose roundtrip checks
+PASS 67 Dragon Knight MOT, bone mapping, anatomical scale, CHR0 export/reopen, SCHM/MOT world pose roundtrip checks

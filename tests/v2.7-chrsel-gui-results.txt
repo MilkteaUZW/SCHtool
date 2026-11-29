@@ -1,0 +1,1 @@
+PASS chrsel GUI checks=33 63 icons/names, stock grid column check, shared name label, mouse drag move+swap, keyboard move/select/undo/redo, verified save+reopen, other members identical, .bak, unchanged save byte-identical, original protected, apply to main FPK

@@ -1,0 +1,1 @@
+﻿PASS combat checks=26762 SEQ files=148 HP rows=171 normal hit values=6364 scripted/cinematic damage values=1096; opcode/operand checks, byte-exact no-op, four-byte edits, reopen, undo/redo/reset, dirty tracking and input preservation

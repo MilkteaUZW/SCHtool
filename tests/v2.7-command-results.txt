@@ -1,0 +1,1 @@
+﻿PASS checks=441 corpus=148 commands=11047 first-action paths=729 SE timing known=1059 unknown=0; call/interleaved order, unsorted/repeated IDs, branch alternatives, real BLACK mappings and input preservation

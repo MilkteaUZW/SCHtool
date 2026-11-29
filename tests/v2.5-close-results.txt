@@ -1,0 +1,52 @@
+watcher=set
+PASS renamed close
+PASS renamed switch
+watcher=set
+PASS renamed-applied close
+PASS renamed-applied switch
+watcher=set
+PASS applied close
+PASS applied switch
+watcher=set
+PASS applied-saved close
+PASS applied-saved switch
+watcher=set
+PASS materialref close
+PASS materialref switch
+watcher=set
+PASS texture close
+PASS texture switch
+watcher=set
+PASS object close
+PASS object switch
+watcher=set
+PASS bone close
+PASS bone switch
+watcher=set
+PASS saved close
+PASS saved switch
+watcher=set
+PASS attack close
+PASS attack switch
+watcher=set
+PASS viewer close
+PASS viewer switch
+watcher=set
+PASS root close
+PASS root switch
+watcher=set
+PASS seq close
+PASS seq switch
+watcher=set
+PASS mot close
+PASS mot switch
+watcher=set
+PASS schm close
+PASS schm switch
+watcher=set
+PASS model close
+PASS model switch
+watcher=set
+PASS combat close
+PASS combat switch
+PASS all close/switch cases

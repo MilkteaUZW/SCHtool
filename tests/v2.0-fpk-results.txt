@@ -1,0 +1,1 @@
+﻿PASS: 83 FPK regression checks; original character-select FPK input retained.

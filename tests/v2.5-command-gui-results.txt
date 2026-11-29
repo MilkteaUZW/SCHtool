@@ -1,0 +1,1 @@
+PASS checks=26; Classic command rows, mouse-driven action/SE alias editing and explicit save, metadata reload, usage/catalog alias sync, command-linked native sound playback and model animation, combo stages, controller guide and aliases, per-stage native animation/audio playback, source FPK unchanged

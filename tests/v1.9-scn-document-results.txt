@@ -1,0 +1,1 @@
+PASS SCN0 document checks=916 all 15 curves across 60 frames, tangents, key deletion/undo/redo, resize undo, camera/projection type, atomic backup, save-failure preservation

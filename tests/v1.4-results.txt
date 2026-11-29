@@ -1,0 +1,11 @@
+PASS Dragon Knight profile checks=247 DK main.dol rows=122 SCH main.dol rows=103
+PASS saved SCHM / capture / speed world-pose checks=1908 maxError=2.38418579101563E-07
+PASS MOT/SCHM archive and timeline checks=7933
+PASS MOT regression checks=44 (SCH IDs, numbered weapons, centimetre/rest-basis translation, Euler radians, direction-roll Euler interpolation, gimbal poles)
+PASS saved SCHM / capture / speed world-pose checks=1548 maxError=4.4703483581543E-07
+PASS native MOT/SCHM ResourceNode checks=15
+PASS DK disc corpus FPK=195 MOT=432 clips=22208 model/MOT pairs=32 convertedClips=690 noMatchingTracks=0
+PASS profile catalog DragonKnight MOT=432 clips=22208 no-op exact
+PASS profile catalog SuperClimaxHeroes MOT=1158 clips=32606 no-op exact
+PASS final GUI game=DragonKnight frame=55 exit=0; MOT and SCHM sidecar checks passed
+PASS final GUI game=SuperClimaxHeroes exit=0; existing editing/playback verified

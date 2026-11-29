@@ -1,0 +1,1 @@
+﻿PASS sound GUI checks=52 system/full lists, alias grid edit without BRSAR changes, embedded WAVE and mapped BRSTM native timed playback, metadata reopen, weak attack timing, ID assignment, row mute/unmute with SEQ save/reopen and remembered ID, SEQ/FPK save/reopen, neighbours preserved, backup, native tree apply, closed source protection; input FPK unchanged

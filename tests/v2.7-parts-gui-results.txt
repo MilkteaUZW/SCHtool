@@ -1,0 +1,1 @@
+PASS parts GUI checks=21 Kabuto trace hand commands=2400 (resolved 2400, actions 74); default hand shape 0, timeline switch/seek, path timing rules, manual override, rules toggle, weapon BRRES attached to R_hand following the motion, settings save/restore/change/remove

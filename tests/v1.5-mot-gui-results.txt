@@ -1,0 +1,1 @@
+PASS game=SuperClimaxHeroes SCHM tree, frame copy/insert, undo/redo, 2x speed edit, MOT/SCHM save/reopen, pose capture, native edited playback frame=63 output=C:\Users\user\Documents\VScode\SCHtool\dist\SCHtool-motion-edit-output

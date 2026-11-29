@@ -1,0 +1,1 @@
+model=0000 box=(-1.020798,-0.000409,-0.177917) / (1.020798,2.209796,0.276169) rendering=True objects=11 drawcalls=11 enabled=11 polygons=True camera=(0,1.104694,3.588223) rotation=(0,0,0) ortho=False fov=45 dimensions=609x398 aspect=1.530151 near=0.002210205 far=100 viewport={Width=609, Height=398} bones=-0.879014,0,-0.05661201 to 0.879045,1.8565,0.08228003

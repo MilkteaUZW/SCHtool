@@ -1,0 +1,1 @@
+﻿PASS combo checks=59214 files=148 base rows=2030 combo rows=9017 weak-repeat=5075 Classic-A-repeat=47 transitions=3547 limit notices=6; Wiki mappings, repeat/mixed inputs, per-stage motion and SE order, branch conditions, form separation, aliases and original bytes

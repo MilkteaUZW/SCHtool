@@ -1,0 +1,1 @@
+PASS SCN0 checks=42 FPK load, edited camera animation from real static SCN0, synchronized MOT playback, GUI keys/copy/paste/undo/redo, SCN0/FPK save/reopen, unrelated members preserved, conflict/closed-source protection; frame=56

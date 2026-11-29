@@ -1,0 +1,1 @@
+﻿PASS W BIN GUI checks=20 native open/property edit, texture edit, native Save/backups/reopen, model preview/CHR0, hex editor UInt32 LE/apply/save/reopen, extraction; original inputs unchanged; output=C:\Users\user\Documents\VScode\SCHtool\dist\SCHtool-wbin-output

@@ -1,0 +1,260 @@
+260	Win	ชนะ
+261	Defeat / hit / down	แพ้ / โดนโจมตี / ล้ม
+262	Form change	เปลี่ยนฟอร์ม
+263	Idle / move / guard	ยืน / เคลื่อนที่ / การ์ด
+264	Super move	ท่าไม้ตาย
+265	Attack	โจมตี
+266	Other	อื่น ๆ
+267	Motion list (entry, win, etc.)	รายการโมชัน (เปิดตัว, ชนะ ฯลฯ)
+268	Non-attack commands	คำสั่งที่ไม่ใช่การโจมตี
+269	Control name	ชื่อการควบคุม
+270	Classic	Classic
+271	Action candidates	แอ็กชันที่เป็นไปได้
+272	Conditions	เงื่อนไข
+273	Order	ลำดับ
+274	Type	ประเภท
+275	ID / display name	ID / ชื่อที่แสดง
+276	Timing	จังหวะ
+277	Save control name edits	บันทึกการแก้ชื่อการควบคุม
+278	Set action candidates…	ตั้งแอ็กชันที่เป็นไปได้…
+279	Play motion	เล่นโมชัน
+280	Play in SE list	เล่นในรายการ SE
+281	The target SE is unknown.	ยังไม่ทราบ SE เป้าหมาย
+282	Non-attack controls and candidate actions. Unconfirmed matches can be set manually. MOT and SE are traced from each character's SEQ.	การควบคุมที่ไม่ใช่การโจมตีและแอ็กชันที่เป็นไปได้ ตั้งการจับคู่ที่ยังไม่ยืนยันเองได้ ติดตาม MOT และ SE จาก SEQ ของแต่ละตัวละคร
+283	Common FPK / MOT|*.fpk;*.mot	FPK / MOT ทั่วไป|*.fpk;*.mot
+284	This motion is decided at run time.	โมชันนี้กำหนดตอนรันไทม์
+285	The manually specified MOT has no ID 	MOT ที่ระบุเองไม่มี ID
+286	. Switch back to automatic search in the FPK.	 โปรดกลับไปค้นหาอัตโนมัติใน FPK
+287	The loaded MOTs have no ID 	MOT ที่โหลดไม่มี ID
+288	. Add a common FPK/MOT or specify another MOT.	 โปรดเพิ่ม FPK/MOT ทั่วไปหรือระบุ MOT อื่น
+289	Select the MOT to play for this ID	เลือก MOT ที่จะเล่นสำหรับ ID นี้
+290	Play	เล่น
+291	Playing: 	กำลังเล่น:
+292	  Hand shapes: 	  รูปมือ:
+293	 applied	 รายการที่ใช้
+294	, unsupported 	, ไม่รองรับ
+295	 items	 รายการ
+296	Load a model with [Open model].	โปรดโหลดโมเดลด้วย [เปิดโมเดล]
+297	Match unconfirmed	ยังไม่ยืนยันการจับคู่
+298	 (candidate)	 (ตัวเลือก)
+299	Table 0x	ตาราง 0x
+300	Action candidates (hex, comma separated)	แอ็กชันที่เป็นไปได้ (ฐานสิบหก คั่นด้วยจุลภาค)
+301	Save to the tool	บันทึกในเครื่องมือ
+302	Action must be 000 to 1FF.	Action ต้องอยู่ระหว่าง 000 ถึง 1FF
+303	Show details (paths, internal IDs, SEQ positions)	แสดงรายละเอียด (เส้นทาง, ID ภายใน, ตำแหน่ง SEQ)
+304	Input	อินพุต
+305	Technique (click to rename)	ชื่อท่า (คลิกเพื่อเปลี่ยนชื่อ)
+306	Motion	โมชัน
+307	SE / voice (when it plays)	SE / เสียงพูด (จังหวะที่ดัง)
+308	Classic input / conditions	อินพุต Classic / เงื่อนไข
+309	Motion (order in path)	โมชัน (ลำดับในเส้นทาง)
+310	SE (order in path)	SE (ลำดับในเส้นทาง)
+311	Conditions / SEQ position	เงื่อนไข / ตำแหน่ง SEQ
+312	Motion: all	โมชัน: ทั้งหมด
+313	With motion	มีโมชัน
+314	Without motion	ไม่มีโมชัน
+315	SE / voice: all	SE / เสียงพูด: ทั้งหมด
+316	With SE / voice	มี SE / เสียงพูด
+317	Without SE / voice	ไม่มี SE / เสียงพูด
+318	Search MOT in FPK automatically	ค้นหา MOT ใน FPK อัตโนมัติ
+319	Pattern 	รูปแบบ
+320	 (motions 	 (โมชัน
+321	, SE/voice 	, SE/เสียงพูด
+322	Content	เนื้อหา
+323	Timing (static candidate)	จังหวะ (ตัวเลือกแบบสถิต)
+324	When it plays / starts	จังหวะที่ดัง / เริ่ม
+325	Execution path (branches are separate candidates)	เส้นทางการทำงาน (แต่ละสาขาเป็นตัวเลือกแยก)
+326	Techniques whose content varies by condition can be checked by switching patterns	ท่าที่เนื้อหาเปลี่ยนตามเงื่อนไขตรวจได้โดยสลับรูปแบบ
+327	Voice	เสียงพูด
+328	Hand shape	รูปมือ
+329	Timing unknown	ยังไม่ทราบจังหวะ
+330	 frame	 เฟรม
+331	After the motion ends	หลังโมชันจบ
+332	Start of the technique	เริ่มท่า
+333	Motion decided at run time	โมชันที่กำหนดตอนรันไทม์
+334	 frames)	 เฟรม)
+335	 (MOT not loaded)	 (ยังไม่โหลด MOT)
+336	Classic: 	Classic:
+337	\n(only in a specific state)	\n(เฉพาะบางสถานะ)
+338	Silent (muted)	ไร้เสียง (ปิดเสียงไว้)
+339	Character voice (waiting for BRSAR)	เสียงตัวละคร (รอโหลด BRSAR)
+340	Character voice (number unknown)	เสียงตัวละคร (ยังไม่ทราบหมายเลข)
+341	Sound decided at run time	เสียงที่กำหนดตอนรันไทม์
+342	None	ไม่มี
+343	 and 	 และอีก
+344	 (may vary)	 (อาจเปลี่ยนไป)
+345	: 	:
+346	Select a row to list its motions and SE/voices below in the order they occur. Double-click a row or the list below to play the motion in the model viewer or preview the SE/voice.	เลือกแถวเพื่อแสดงโมชันและ SE/เสียงพูดด้านล่างตามลำดับที่เกิด ดับเบิลคลิกแถวหรือรายการด้านล่างเพื่อเล่นโมชันในตัวดูโมเดลหรือฟัง SE/เสียงพูด
+347	  This technique varies by condition (	  ท่านี้เปลี่ยนตามเงื่อนไข (
+348	 patterns).	 รูปแบบ)
+349	This technique has no playable motion.	ท่านี้ไม่มีโมชันที่เล่นได้
+350	This technique has no SE/voice to preview (excluding run-time and muted sounds).	ท่านี้ไม่มี SE/เสียงพูดให้ฟัง (ไม่รวมเสียงที่กำหนดตอนรันไทม์และที่ปิดเสียง)
+351	End of the motion	ตอนโมชันจบ
+352	Together with the motion start	พร้อมกับตอนเริ่มโมชัน
+353	  SE/voice: synced 	  SE/เสียงพูด: ซิงก์
+354	, not played 	, ไม่เล่น
+355	 (timing unknown, etc.)	 (ไม่ทราบจังหวะ ฯลฯ)
+356	: not played because the timing is unknown	: ไม่เล่นเพราะไม่ทราบจังหวะ
+357	: not played because the sound is decided at run time	: ไม่เล่นเพราะเสียงกำหนดตอนรันไทม์
+358	: not played because no BRSAR is loaded	: ไม่เล่นเพราะยังไม่ได้โหลด BRSAR
+359	: this sound is not in the BRSAR	: ไม่มีเสียงนี้ใน BRSAR
+360	: external BRSTM sounds are not synced (preview them in the SE list)	: เสียง BRSTM ภายนอกไม่ซิงก์ (ฟังได้ในรายการ SE)
+361	Command list (Classic)…	รายการคำสั่ง (Classic)…
+362	SCHtool — Command list (Classic Controller)	SCHtool — รายการคำสั่ง (Classic Controller)
+363	Load from the open FPK	โหลดจาก FPK ที่เปิดอยู่
+364	Super move viewer…	ตัวดูท่าไม้ตาย…
+365	BRSAR / SE list…	BRSAR / รายการ SE…
+366	Edit and save action name…	แก้ไขและบันทึกชื่อแอ็กชัน…
+367	Save name cell edit	บันทึกการแก้ช่องชื่อ
+368	Model|*.fpk;*.brres;*.mdl0;*.bin	โมเดล|*.fpk;*.brres;*.mdl0;*.bin
+369	MOT in the FPK will be searched automatically.	จะค้นหา MOT ใน FPK อัตโนมัติ
+370	▶ Play the motion in the model viewer	▶ เล่นโมชันในตัวดูโมเดล
+371	♪ Preview SE / voice	♪ ฟัง SE / เสียงพูด
+372	No Super Climax Heroes SEQ with an input command table.	ไม่มี SEQ ของ Super Climax Heroes ที่มีตารางคำสั่งอินพุต
+373	Action names saved to the tool. The FPK/SEQ is not changed.	บันทึกชื่อแอ็กชันในเครื่องมือแล้ว FPK/SEQ ไม่เปลี่ยน
+374	Action name	ชื่อแอ็กชัน
+375	Form candidate 	ฟอร์มที่เป็นไปได้
+376	 / condition 0x	 / เงื่อนไข 0x
+377	… (full conditions in the tooltip)	… (เงื่อนไขทั้งหมดอยู่ในทูลทิป)
+378	Path	เส้นทาง
+379	No playback / partial	ไม่มีการเล่น / บางส่วน
+380	Dynamic MOT (unknown)	MOT ไดนามิก (ไม่ทราบ)
+381	Silent (no playback)	ไร้เสียง (ไม่เล่น)
+382	Relative SE 	SE สัมพัทธ์
+383	 (waiting for base ID)	 (รอ ID ฐาน)
+384	Dynamic SE (unknown)	SE ไดนามิก (ไม่ทราบ)
+385	Branches are separate candidates. Commands are shown in call order. Conditions and run-time variables change playback. / 	แต่ละสาขาเป็นตัวเลือกแยก แสดงคำสั่งตามลำดับการเรียก เงื่อนไขและตัวแปรตอนรันไทม์ทำให้การเล่นเปลี่ยน /
+386	 / combo expansion limit reached	 / ถึงขีดจำกัดการขยายคอมโบ
+387	The SE target is dynamic or its base ID is unknown.	SE เป้าหมายเป็นไดนามิกหรือยังไม่ทราบ ID ฐาน
+388	SEQ,Input,Name,Action,Path,Order,Type,Target,Timing,SEQ position	SEQ,อินพุต,ชื่อ,Action,เส้นทาง,ลำดับ,ประเภท,เป้าหมาย,จังหวะ,ตำแหน่ง SEQ
+389	Free run	ฟรีรัน
+390	D-pad	ปุ่มทิศทาง
+391	Stick	สติ๊ก
+392	Moves relative to the opponent	เคลื่อนที่โดยอิงคู่ต่อสู้
+393	Step	สเต็ป
+394	Same direction twice on the D-pad	กดทิศทางเดิมสองครั้ง
+395	Same direction twice on the stick	ดันสติ๊กทิศเดิมสองครั้ง
+396	Back and sideways. Forward step not included	ด้านหลังและด้านข้าง ไม่รวมสเต็ปไปข้างหน้า
+397	Jump	กระโดด
+398	Jump input	กดกระโดด
+399	Jump during combo	กระโดดระหว่างคอมโบ
+400	R during a supported combo	R ระหว่างคอมโบที่รองรับ
+401	C during a supported combo	C ระหว่างคอมโบที่รองรับ
+402	Supported characters only. Rider gauge 1	เฉพาะตัวละครที่รองรับ ไรเดอร์เกจ 1
+403	Dash action	แดชแอ็กชัน
+404	Movement or shooting depending on the character	เคลื่อนที่หรือยิงขึ้นกับตัวละคร
+405	Varies with a direction input	เปลี่ยนตามทิศทางที่กด
+406	Varies with direction and airborne state	เปลี่ยนตามทิศทางและสถานะกลางอากาศ
+407	Rider gauge 4	ไรเดอร์เกจ 4
+408	Rider cancel	ไรเดอร์แคนเซิล
+409	Shake the Remote	สะบัดรีโมต
+410	During a normal combo. Rider gauge 1	ระหว่างคอมโบปกติ ไรเดอร์เกจ 1
+411	Character-specific action	แอ็กชันเฉพาะตัวละคร
+412	Style action	แอ็กชันตามสไตล์
+413	Remote D-pad	ปุ่มทิศทางของรีโมต
+414	Effect varies with style and direction	ผลเปลี่ยนตามสไตล์และทิศทาง
+415	Charge rider gauge	ชาร์จไรเดอร์เกจ
+416	Hold −	กด − ค้าง
+417	Until the gauge is full	จนกว่าเกจจะเต็ม
+418	Guard	การ์ด
+419	D-pad away from the opponent	ปุ่มทิศทางตรงข้ามคู่ต่อสู้
+420	Stick away from the opponent	สติ๊กตรงข้ามคู่ต่อสู้
+421	Uses the guard gauge	ใช้เกจการ์ด
+422	Down recovery	ฟื้นจากการล้ม
+423	Y or B while down	Y หรือ B ระหว่างล้ม
+424	A or B while down	A หรือ B ระหว่างล้ม
+425	Y/A recovers forward, B backward	Y/A ฟื้นไปข้างหน้า B ฟื้นไปข้างหลัง
+426	Air recovery	ตั้งหลักกลางอากาศ
+427	Y or B while knocked away	Y หรือ B ระหว่างถูกกระเด็น
+428	A or B while knocked away	A หรือ B ระหว่างถูกกระเด็น
+429	Regain balance in the air	ตั้งหลักกลางอากาศ
+430	Guard cancel backstep	การ์ดแคนเซิลถอยหลัง
+431	R while guarding	R ระหว่างการ์ด
+432	C while guarding	C ระหว่างการ์ด
+433	Guard gauge 30%	เกจการ์ด 30%
+434	Guard counter	การ์ดเคาน์เตอร์
+435	ZR while guarding	ZR ระหว่างการ์ด
+436	Shake the Remote while guarding	สะบัดรีโมตระหว่างการ์ด
+437	Guard gauge 50%	เกจการ์ด 50%
+438	Rider counter	ไรเดอร์เคาน์เตอร์
+439	L + R while being hit	L + R ระหว่างโดนโจมตี
+440	Shake the Remote while being hit	สะบัดรีโมตระหว่างโดนโจมตี
+441	Guard gauge 90%	เกจการ์ด 90%
+442	Throw	ทุ่ม
+443	Away from the opponent + B	ทิศตรงข้ามคู่ต่อสู้ + B
+444	Input to throw the opponent	อินพุตทุ่มคู่ต่อสู้
+445	Throw escape	สลัดการทุ่ม
+446	Y or B just before being thrown	Y หรือ B ก่อนถูกทุ่ม
+447	A or B just before being thrown	A หรือ B ก่อนถูกทุ่ม
+448	Counter to throws	รับมือการทุ่ม
+449	Final Reflect	Final Reflect
+450	A when shown → the indicated D-pad direction	A เมื่อขึ้น → ปุ่มทิศทางที่กำหนด
+451	A when shown → the indicated direction	A เมื่อขึ้น → ทิศทางที่กำหนด
+452	During Climax Time. Rider gauge 4. Three direction inputs	ระหว่าง Climax Time ไรเดอร์เกจ 4 กดทิศทาง 3 ครั้ง
+453	A (weak)	A (เบา)
+454	Y (weak)	Y (เบา)
+455	B (strong)	B (หนัก)
+456	A+B (special)	A+B (ท่าพิเศษ)
+457	A (special)	A (ท่าพิเศษ)
+458	Z (Arts)	Z (อาร์ต)
+459	ZL (Arts)	ZL (อาร์ต)
+460	Direction 0x	ทิศทาง 0x
+461	\nNunchuk: 	\nนันชัก:
+462	\nRequired state 0x	\nสถานะที่จำเป็น 0x
+463	 / forbidden state 0x	 / สถานะต้องห้าม 0x
+464	Names in an FPK must be safe relative paths (ASCII, up to 32 bytes): 	ชื่อใน FPK ต้องเป็นพาธสัมพัทธ์ที่ปลอดภัย (ASCII ไม่เกิน 32 ไบต์):
+465	This is not a Super Climax Heroes FPK.	นี่ไม่ใช่ FPK ของ Super Climax Heroes
+466	The FPK entry count is invalid.	จำนวนรายการใน FPK ไม่ถูกต้อง
+467	The FPK file name is invalid.	ชื่อไฟล์ใน FPK ไม่ถูกต้อง
+468	Duplicate name in the FPK: 	ชื่อซ้ำใน FPK:
+469	Invalid range or size in the FPK: 	ช่วงหรือขนาดใน FPK ไม่ถูกต้อง:
+470	Data ranges overlap in the FPK.	ช่วงข้อมูลใน FPK ซ้อนกัน
+471	Duplicate name: 	ชื่อซ้ำ:
+472	The FPK is too large.	FPK ใหญ่เกินไป
+473	The PRS data ends early.	ข้อมูล PRS จบก่อนกำหนด
+474	The PRS size is invalid.	ขนาด PRS ไม่ถูกต้อง
+475	PRS reference position or unpacked size is invalid.	ตำแหน่งอ้างอิงหรือขนาดที่คลายแล้วของ PRS ไม่ถูกต้อง
+476	Duplicate name.	ชื่อซ้ำ
+477	Select a file directly under the FPK.	โปรดเลือกไฟล์ที่อยู่ใต้ FPK โดยตรง
+478	The extra data of this v3 palette cannot be saved: 	บันทึกข้อมูลเพิ่มเติมของพาเลต v3 นี้ไม่ได้:
+479	The BrawlCrate menu was not found.	ไม่พบเมนูของ BrawlCrate
+480	Close FPK	ปิด FPK
+481	Save FPK	บันทึก FPK
+482	Save FPK as…	บันทึก FPK เป็น…
+483	Add internal file…	เพิ่มไฟล์ภายใน…
+484	Replace selected file…	แทนที่ไฟล์ที่เลือก…
+485	Rename selected file…	เปลี่ยนชื่อไฟล์ที่เลือก…
+486	Delete selected file	ลบไฟล์ที่เลือก
+487	Edit selected file as binary…	แก้ไขไฟล์ที่เลือกแบบไบนารี…
+488	View texture / edit as PNG…	ดูเท็กซ์เจอร์ / แก้เป็น PNG…
+489	Load selected MOT into the model editor	โหลด MOT ที่เลือกเข้าตัวแก้ไขโมเดล
+490	Select a MOT file.	โปรดเลือกไฟล์ MOT
+491	Extract all…	แตกไฟล์ทั้งหมด…
+492	Open MOT / SCHM…	เปิด MOT / SCHM…
+493	New MOT…	MOT ใหม่…
+494	Edit selected MOT / SCHM contents and frames…	แก้ไขเนื้อหาและเฟรมของ MOT / SCHM ที่เลือก…
+495	How to use	วิธีใช้
+496	SCN0 camera + motion playback…	เล่นกล้อง SCN0 + โมชัน…
+497	SCHtool startup error	ข้อผิดพลาดตอนเริ่ม SCHtool
+498	Select a MOT or SCHM.	โปรดเลือก MOT หรือ SCHM
+499	The source file was closed. Save as a separate file.	ไฟล์ต้นฉบับถูกปิดแล้ว โปรดบันทึกเป็นไฟล์แยก
+500	The source tree was changed by another operation. To avoid overwriting, save it separately as MOT/SCHM.	โครงสร้างต้นฉบับถูกเปลี่ยนโดยการทำงานอื่น เพื่อไม่ให้เขียนทับ โปรดบันทึกแยกเป็น MOT/SCHM
+501	Reduce to one motion to apply to the source SCHM. With several motions, save as MOT.	หากจะใช้กับ SCHM ต้นฉบับต้องเหลือโมชันเดียว ถ้ามีหลายโมชันให้บันทึกเป็น MOT
+502	Open an FPK first.	โปรดเปิด FPK ก่อน
+503	Select an internal file directly under the FPK.	โปรดเลือกไฟล์ภายในที่อยู่ใต้ FPK โดยตรง
+504	SCHtool — Open FPK	SCHtool — เปิด FPK
+505	Save the FPK changes before closing?\n[Yes] Save and close\n[No] Discard changes and close\n[Cancel] Keep editing	บันทึกการเปลี่ยนแปลงของ FPK ก่อนปิดหรือไม่?\n[ใช่] บันทึกแล้วปิด\n[ไม่] ละทิ้งการเปลี่ยนแปลงแล้วปิด\n[ยกเลิก] แก้ไขต่อ
+506	SCHtool — Close FPK	SCHtool — ปิด FPK
+507	SCHtool — Save FPK	SCHtool — บันทึก FPK
+508	Saved.\n	บันทึกแล้ว\n
+509	File to add	ไฟล์ที่จะเพิ่ม
+510	Relative path in the FPK (ASCII, up to 32 bytes)	พาธสัมพัทธ์ใน FPK (ASCII ไม่เกิน 32 ไบต์)
+511	Replacement file	ไฟล์ที่ใช้แทนที่
+512	Rename in FPK	เปลี่ยนชื่อใน FPK
+513	 — delete from the FPK?	 — ลบออกจาก FPK หรือไม่?
+514	Select a new folder to extract to	โปรดเลือกโฟลเดอร์ใหม่สำหรับแตกไฟล์
+515	Stopped to protect an existing file: 	หยุดเพื่อป้องกันไฟล์ที่มีอยู่:
+516	Extracted.	แตกไฟล์แล้ว
+517	Files over 1 MiB: extract, edit in an external editor and replace.	ไฟล์ที่ใหญ่กว่า 1 MiB ให้แตกออก แก้ในโปรแกรมภายนอก แล้วแทนที่
+518	SCHtool binary edit — 	SCHtool แก้ไขไบนารี —
+519	Apply changes	นำการเปลี่ยนแปลงไปใช้

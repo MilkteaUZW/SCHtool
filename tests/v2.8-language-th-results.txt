@@ -1,0 +1,1 @@
+PASS language GUI checks=30 lang=th catalogue=2269; menus, command list (simple view, motion list), SE list and HP window show no Japanese; cells/lists display translations while values stay Japanese; filters work; » overflow lists hidden menus, opens submenus in place, returns them, hides when all fit

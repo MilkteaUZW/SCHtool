@@ -1,0 +1,248 @@
+780	The BRSAR you specified	BRSAR ที่ระบุ
+781	BRSAR loaded automatically (	โหลด BRSAR อัตโนมัติแล้ว (
+782	): 	):
+783	  Choose another BRSAR with [Open BRSAR…].	  เลือก BRSAR อื่นได้ด้วย [เปิด BRSAR…]
+784	 sounds. Registered names and display names are managed separately.	 เสียง ชื่อที่ลงทะเบียนและชื่อที่แสดงจัดการแยกกัน
+785	No SEQ with confirmed SE settings.	ไม่มี SEQ ที่มีค่า SE ที่ยืนยันแล้ว
+786	Unknown / BRSAR not loaded	ไม่ทราบ / ยังไม่ได้โหลด BRSAR
+787	Silent (original data)	ไร้เสียง (ข้อมูลเดิม)
+788	Silent (not played on the console)	ไร้เสียง (ไม่เล่นบนเครื่องจริง)
+789	Relative value 	ค่าสัมพัทธ์
+790	Character base ID + relative value	ID ฐานตัวละคร + ค่าสัมพัทธ์
+791	Direct ID / with mode offset	ID ตรง / มีการบวกตามโหมด
+792	Direct ID	ID ตรง
+793	Dynamic / target unknown (reference only)	ไดนามิก / ไม่ทราบเป้าหมาย (อ้างอิงเท่านั้น)
+794	 / muted	 / ปิดเสียง
+795	Unsaved SE changes / 	มีการเปลี่ยน SE ที่ยังไม่บันทึก /
+796	 commands (dynamic 	 คำสั่ง (ไดนามิก
+797	, silent 	, ไร้เสียง
+798	). Scenes and frames are static candidates. Branches, forms and waits change the real timing.	) ฉากและเฟรมเป็นตัวเลือกแบบสถิต สาขา ฟอร์ม และการรอทำให้จังหวะจริงเปลี่ยน
+799	Cursor move (guessed from the registered name)	เลื่อนเคอร์เซอร์ (อ้างอิงจากชื่อที่ลงทะเบียน)
+800	Confirm / select (guessed from the registered name)	ยืนยัน / เลือก (อ้างอิงจากชื่อที่ลงทะเบียน)
+801	Cancel (guessed from the registered name)	ยกเลิก (อ้างอิงจากชื่อที่ลงทะเบียน)
+802	Battle common (guessed from the registered name, frame unknown)	ใช้ร่วมในการต่อสู้ (อ้างอิงจากชื่อที่ลงทะเบียน ไม่ทราบเฟรม)
+803	Registered only / no SEQ reference confirmed	ลงทะเบียนเท่านั้น / ยังไม่พบการอ้างอิงใน SEQ
+804	No sound ID.	ไม่มี ID เสียง
+805	SE display name saved to the tool (BRSAR registered name kept): 	บันทึกชื่อ SE ที่แสดงในเครื่องมือแล้ว (คงชื่อที่ลงทะเบียนใน BRSAR):
+806	Sound ID not in the BRSAR: 	ไม่มี ID เสียงนี้ใน BRSAR:
+807	Select a playback setting row.	โปรดเลือกแถวการตั้งค่าการเล่น
+808	The selected rows are already silent.	แถวที่เลือกไร้เสียงอยู่แล้ว
+809	 rows muted (ID argument changed to a value the game does not play)	 แถวถูกปิดเสียง (เปลี่ยนอาร์กิวเมนต์ ID เป็นค่าที่เกมไม่เล่น)
+810	. Dynamic settings 	 ค่าแบบไดนามิก
+811	 rows excluded	 แถวไม่รวม
+812	. Saving the FPK/SEQ applies it on the console and in Dolphin.	 บันทึก FPK/SEQ แล้วจะมีผลบนเครื่องจริงและ Dolphin
+813	Select muted rows.	โปรดเลือกแถวที่ปิดเสียง
+814	Choose the SE to assign to the silent rows with no recorded original SE (	เลือก SE ที่จะกำหนดให้แถวไร้เสียงที่ไม่มีบันทึก SE เดิม (
+815	 rows)	 แถว)
+816	Some rows use relative values. Check the character base ID.	มีแถวที่ใช้ค่าสัมพัทธ์ โปรดตรวจ ID ฐานของตัวละคร
+817	 rows unmuted.	 แถวยกเลิกการปิดเสียงแล้ว
+818	This row is muted. Unmute it to preview.	แถวนี้ปิดเสียงอยู่ โปรดยกเลิกการปิดเสียงเพื่อฟัง
+819	The setting is dynamic or the base ID is unknown. Preview from the BRSAR list.	ค่าเป็นไดนามิกหรือยังไม่ทราบ ID ฐาน โปรดฟังจากรายการ BRSAR
+820	Select a sound row.	โปรดเลือกแถวเสียง
+821	Select this SE	เลือก SE นี้
+822	Preview	ฟัง
+823	The sound ID is not in the BRSAR.	ไม่มี ID เสียงนี้ใน BRSAR
+824	Not rewritten here because the setting is dynamic or the target character's base is unknown.	ไม่เขียนทับในหน้านี้เพราะค่าเป็นไดนามิกหรือยังไม่ทราบฐานของตัวละครเป้าหมาย
+825	Select the SE for this playback setting	เลือก SE สำหรับการตั้งค่าการเล่นนี้
+826	Select the target ID in the BRSAR list tab. Use [Change selected SE] for SEQ changes.	โปรดเลือก ID เป้าหมายในแท็บรายการ BRSAR สำหรับการแก้ SEQ ให้ใช้ [เปลี่ยน SE ที่เลือก]
+827	Change the source of sound ID 	เปลี่ยนแหล่งเสียงของ ID เสียง
+828
+829	BRSAR ID 	ID ใน BRSAR
+830	: source changed. Save the BRSAR under another name. Registered names and IDs are kept.	: เปลี่ยนแหล่งเสียงแล้ว โปรดบันทึก BRSAR เป็นชื่ออื่น ชื่อที่ลงทะเบียนและ ID คงเดิม
+831	Select a sound.	โปรดเลือกเสียง
+832	Specify the external BRSTM for this STRM manually. The setting is kept for next time.	โปรดระบุ BRSTM ภายนอกของ STRM นี้เอง การตั้งค่าจะถูกเก็บไว้ครั้งต่อไป
+833	This sound format cannot be previewed.	ฟังรูปแบบเสียงนี้ไม่ได้
+834	No playable audio data.	ไม่มีข้อมูลเสียงที่เล่นได้
+835	Preview: 	ฟัง:
+836	Select an STRM.	โปรดเลือก STRM
+837	External BRSTM|*.brstm	BRSTM ภายนอก|*.brstm
+838	The source FPK was closed or changed in another window. You can save the selected SEQ under another name.	FPK ต้นฉบับถูกปิดหรือถูกแก้ในหน้าต่างอื่น บันทึก SEQ ที่เลือกเป็นชื่ออื่นได้
+839	Applied to the FPK. Save the FPK in the main window.	นำไปใช้กับ FPK แล้ว โปรดบันทึก FPK ในหน้าหลัก
+840	Available when an FPK is loaded.	ใช้ได้เมื่อโหลด FPK
+841	Save under a name different from the source FPK.	โปรดบันทึกเป็นชื่อที่ต่างจาก FPK ต้นฉบับ
+842	SEQ item not found.	ไม่พบรายการ SEQ
+843	FPK saved: 	บันทึก FPK แล้ว:
+844	SEQ saved: 	บันทึก SEQ แล้ว:
+845	BRSAR saved: 	บันทึก BRSAR แล้ว:
+846	SEQ,Setting,Action ID,Scene candidate,Timing,Sound ID,Registered name,Display name,SEQ position	SEQ,ค่า,ID แอ็กชัน,ฉากที่เป็นไปได้,จังหวะ,ID เสียง,ชื่อที่ลงทะเบียน,ชื่อที่แสดง,ตำแหน่ง SEQ
+847	Effects (particles / BREFF) are not drawn. Effect models (BRRES) can be shown with [Extra models].	ไม่วาดเอฟเฟกต์ (พาร์ทิเคิล / BREFF) แสดงโมเดลเอฟเฟกต์ (BRRES) ได้ด้วย [โมเดลเพิ่มเติม]
+848	Screen effects (flash, blur, cut-in images, screen shake) are not reproduced.	ไม่จำลองเอฟเฟกต์หน้าจอ (แฟลช, เบลอ, ภาพคัตอิน, จอสั่น)
+849	The stage and background are not shown.	ไม่แสดงฉากและพื้นหลัง
+850	Hit stop, slow motion and other in-game time changes are not reproduced (plays at 60 fps).	ไม่จำลองการหยุดตอนโดนตี สโลว์โมชัน และการเปลี่ยนเวลาในเกมอื่น ๆ (เล่นที่ 60 fps)
+851	The meaning of the opponent's facing (SEQ direction setting 3404) is not analysed, so the opponent is placed at the attacker's origin with the same facing. Adjust manually if it is off.	ยังไม่ได้วิเคราะห์ความหมายของทิศหันของคู่ต่อสู้ (ค่าทิศทาง 3404 ใน SEQ) จึงวางคู่ต่อสู้ที่จุดเดียวกันและหันทางเดียวกับผู้โจมตี หากคลาดเคลื่อนโปรดปรับเอง
+852	, then 	 แล้วอีก
+853	 more frames, then starts	 เฟรมจึงเริ่ม
+854	Right after the previous motion (no wait)	ทันทีหลังโมชันก่อนหน้า (ไม่รอ)
+855	Waits for the previous motion to end	รอให้โมชันก่อนหน้าจบ
+856	 frames later 	 เฟรมให้หลัง
+857	starts	เริ่ม
+858	At frame 	ที่เฟรม
+859	 of the previous motion	 ของโมชันก่อนหน้า
+860	Wait time unknown; assumed to start after the previous motion ends	ไม่ทราบเวลารอ จึงถือว่าเริ่มหลังโมชันก่อนหน้าจบ
+861	No super move motion could be identified from this action.	ระบุโมชันท่าไม้ตายจากแอ็กชันนี้ไม่ได้
+862	: no camera found for it (length 	: ไม่พบกล้องที่ตรงกัน (ความยาว
+863	 frames). The camera does not move in this part.	 เฟรม) ช่วงนี้กล้องจะไม่ขยับ
+864	Starts together with the attacker motion of the same length 	เริ่มพร้อมโมชันผู้โจมตีที่ยาวเท่ากัน
+865
+866	From the opponent's previous motion: 	จากโมชันก่อนหน้าของคู่ต่อสู้:
+867	Cannot match the timing to the attacker (	จับคู่จังหวะกับผู้โจมตีไม่ได้ (
+868	several motions with the same length	มีโมชันความยาวเท่ากันหลายตัว
+869	no motion with the same length	ไม่มีโมชันความยาวเท่ากัน
+870	). Placed at the start of the technique	) วางไว้ที่จุดเริ่มท่า
+871	The opponent's action (hit reactions) could not be identified from the SEQ. The opponent is shown in an idle pose.	ระบุแอ็กชันของคู่ต่อสู้ (โมชันโดนโจมตี) จาก SEQ ไม่ได้ คู่ต่อสู้จะแสดงในท่ายืน
+872	No SEQ command that moves the opponent was found, so the opponent is assumed to share the attacker's origin.	ไม่พบคำสั่ง SEQ ที่ย้ายคู่ต่อสู้ จึงถือว่าคู่ต่อสู้อยู่ที่จุดเดียวกับผู้โจมตี
+873	: start time unknown: 	: ไม่ทราบเวลาเริ่ม:
+874	Load the character FPK first.	โปรดโหลด FPK ของตัวละครก่อน
+875	Show opponent	แสดงคู่ต่อสู้
+876	SCHtool — Super move viewer (attacker + opponent + camera + extra models)	SCHtool — ตัวดูท่าไม้ตาย (ผู้โจมตี + คู่ต่อสู้ + กล้อง + โมเดลเพิ่มเติม)
+877	▶ Play / pause	▶ เล่น / หยุดชั่วคราว
+878	To start	ไปต้น
+879	Choose opponent model…	เลือกโมเดลคู่ต่อสู้…
+880	Use the same character as opponent	ใช้ตัวละครเดียวกันเป็นคู่ต่อสู้
+881	Manual opponent offset X	ปรับตำแหน่งคู่ต่อสู้เอง X
+882	Facing (deg)	ทิศหัน (องศา)
+883	Reset adjustment	รีเซ็ตการปรับ
+884	Extra models (effects, weapons…)…	โมเดลเพิ่มเติม (เอฟเฟกต์, อาวุธ…)…
+885	Target	เป้าหมาย
+886	Start frame	เฟรมเริ่ม
+887	Length	ความยาว
+888	Camera	กล้อง
+889	Basis for placement and timing	ที่มาของตำแหน่งและจังหวะ
+890	Not reproduced / unconfirmed (not shown in the viewer)	สิ่งที่ไม่จำลอง / ยังไม่ยืนยัน (ไม่แสดงในตัวดู)
+891	No action using super move motions (0030.mot) was found for this character.	ไม่พบแอ็กชันที่ใช้โมชันท่าไม้ตาย (0030.mot) ของตัวละครนี้
+892	Super move (Action 	ท่าไม้ตาย (Action
+893	Super move related action (Action 	แอ็กชันที่เกี่ยวกับท่าไม้ตาย (Action
+894	Camera file cam/chr/	ไฟล์กล้อง cam/chr/
+895	/0000.brsca is not in the FPK.	/0000.brsca ไม่มีใน FPK
+896	Unreadable data.	ข้อมูลที่อ่านไม่ได้
+897	Select a model in the model viewer.	โปรดเลือกโมเดลในตัวดูโมเดล
+898	Attacker	ผู้โจมตี
+899	Opponent	คู่ต่อสู้
+900	Cannot load the saved opponent model: 	โหลดโมเดลคู่ต่อสู้ที่บันทึกไว้ไม่ได้:
+901	 (no fighter in view)	 (ไม่มีตัวละครในภาพ)
+902	Cuts with no fighter in front of the camera: 	คัตที่ไม่มีตัวละครอยู่หน้ากล้อง:
+903	. In the game the fighters themselves move by SEQ movement commands, but this viewer does not reproduce that movement, so the framing is off (use the manual offset to get closer).	 ในเกมตัวละครจะเคลื่อนที่ด้วยคำสั่งเคลื่อนที่ใน SEQ แต่ตัวดูนี้ไม่จำลองการเคลื่อนที่นั้น องค์ประกอบภาพจึงคลาดเคลื่อน (ปรับตำแหน่งเองเพื่อให้ใกล้ขึ้นได้)
+904	[unconfirmed]	[ยังไม่ยืนยัน]
+905	Character FPK / BRRES|*.fpk;*.brres	FPK / BRRES ตัวละคร|*.fpk;*.brres
+906	Opponent model (humanoid character)	โมเดลคู่ต่อสู้ (ตัวละครรูปร่างมนุษย์)
+907	This FPK has no character model (chr/…/0000.brres).	FPK นี้ไม่มีโมเดลตัวละคร (chr/…/0000.brres)
+908	Opponent: none (model not found)	คู่ต่อสู้: ไม่มี (ไม่พบโมเดล)
+909	Same character (stand-in opponent)	ตัวละครเดียวกัน (คู่ต่อสู้ชั่วคราว)
+910	The opponent file has no model (MDL0).	ไฟล์คู่ต่อสู้ไม่มีโมเดล (MDL0)
+911	Opponent: 	คู่ต่อสู้:
+912	 (no hit motion, idle pose)	 (ไม่มีโมชันโดนโจมตี ท่ายืน)
+913	No super move to play.	ไม่มีท่าไม้ตายให้เล่น
+914	Frame 	เฟรม
+915	  Attacker 	  ผู้โจมตี
+916	  Camera 	  กล้อง
+917	No matching palette. Add a .brplt with the same name to the FPK.	ไม่มีพาเลตที่ตรงกัน โปรดเพิ่ม .brplt ชื่อเดียวกันลงใน FPK
+918	This is not a Climax Heroes W container BIN. Check the offset table, terminator and 32-byte alignment.	นี่ไม่ใช่ BIN แบบคอนเทนเนอร์ของ Climax Heroes W โปรดตรวจตารางออฟเซ็ต จุดสิ้นสุด และการจัดแนว 32 ไบต์
+919	The number of BIN entries cannot be changed. Replace existing entries.	เปลี่ยนจำนวนรายการใน BIN ไม่ได้ โปรดแทนที่รายการที่มีอยู่
+920	The BIN has no internal data.	BIN ไม่มีข้อมูลภายใน
+921	The BIN exceeds the size that can be saved.	BIN ใหญ่เกินกว่าที่บันทึกได้
+922	The BIN size is invalid.	ขนาด BIN ไม่ถูกต้อง
+923	Write value	เขียนค่า
+924	The BIN exceeds the editable size.	BIN ใหญ่เกินกว่าที่แก้ไขได้
+925	SCHtool — BIN binary edit — 	SCHtool — แก้ไขไบนารี BIN —
+926	Position (hex)	ตำแหน่ง (ฐานสิบหก)
+927	Get selection position	ดึงตำแหน่งที่เลือก
+928	Read value	อ่านค่า
+929	Paste hex	วางฐานสิบหก
+930	Select all	เลือกทั้งหมด
+931	Revert changes	ย้อนการเปลี่ยนแปลง
+932	Discard unapplied BIN changes?	ละทิ้งการเปลี่ยนแปลง BIN ที่ยังไม่นำไปใช้หรือไม่?
+933	SCHtool — BIN edit	SCHtool — แก้ไข BIN
+934	Size: 	ขนาด:
+935	 bytes    Selection: 0x	 ไบต์    ที่เลือก: 0x
+936	 bytes    Values are read and written as W little-endian.	 ไบต์    อ่านและเขียนค่าแบบ little-endian ของ W
+937	The value range goes past the end of the data.	ช่วงค่าเกินจุดสิ้นสุดของข้อมูล
+938	Climax Heroes W BIN	BIN ของ Climax Heroes W
+939	Little-endian / relative offsets / 32-byte alignment	Little-endian / ออฟเซ็ตสัมพัทธ์ / จัดแนว 32 ไบต์
+940	The BIN nesting is too deep.	BIN ซ้อนกันลึกเกินไป
+941	The BIN internal data is too large.	ข้อมูลภายใน BIN ใหญ่เกินไป
+942	Select a container entry in the BIN.	โปรดเลือกรายการคอนเทนเนอร์ใน BIN
+943	The number of BIN entries cannot be changed. Replace existing entries.	เปลี่ยนจำนวนรายการใน BIN ไม่ได้ โปรดแทนที่รายการที่มีอยู่
+944	The BIN entry order cannot be changed. Replace existing entries.	เปลี่ยนลำดับรายการใน BIN ไม่ได้ โปรดแทนที่รายการที่มีอยู่
+945	The BIN is too large.	BIN ใหญ่เกินไป
+946	Open W BIN…	เปิด BIN ของ W…
+947	Save BIN	บันทึก BIN
+948	Save BIN as…	บันทึก BIN เป็น…
+949	Close BIN	ปิด BIN
+950	Extract selected item…	แตกรายการที่เลือก…
+951	Replace selected item…	แทนที่รายการที่เลือก…
+952	Edit selected data as hex / values…	แก้ข้อมูลที่เลือกเป็นฐานสิบหก / ค่า…
+953	Extract all internal files…	แตกไฟล์ภายในทั้งหมด…
+954	Play selected CHR0 on the W model	เล่น CHR0 ที่เลือกบนโมเดล W
+955	Preview selected model	พรีวิวโมเดลที่เลือก
+956	Save selected texture as PNG…	บันทึกเท็กซ์เจอร์ที่เลือกเป็น PNG…
+957	Replace selected texture with PNG…	แทนที่เท็กซ์เจอร์ที่เลือกด้วย PNG…
+958	SCHtool (*.fpk;*.bin;*.mot;*.schm;*.brres)|*.fpk;*.bin;*.mot;*.schm;*.brres|W BIN (*.bin)|*.bin|All files (*.*)|*.*	SCHtool (*.fpk;*.bin;*.mot;*.schm;*.brres)|*.fpk;*.bin;*.mot;*.schm;*.brres|W BIN (*.bin)|*.bin|ไฟล์ทั้งหมด (*.*)|*.*
+959	Open a Climax Heroes W BIN first.	โปรดเปิด BIN ของ Climax Heroes W ก่อน
+960	Select an item of the open BIN.	โปรดเลือกรายการใน BIN ที่เปิดอยู่
+961	BIN not found.	ไม่พบ BIN
+962	The BIN exceeds the size that can be loaded.	BIN ใหญ่เกินกว่าที่โหลดได้
+963	Climax Heroes W — Open BIN	Climax Heroes W — เปิด BIN
+964	W BIN (*.bin)|*.bin|All files (*.*)|*.*	W BIN (*.bin)|*.bin|ไฟล์ทั้งหมด (*.*)|*.*
+965	Climax Heroes W — Save BIN	Climax Heroes W — บันทึก BIN
+966	Extract the selected BIN item	แตกรายการที่เลือกใน BIN
+967	All files (*.*)|*.*	ไฟล์ทั้งหมด (*.*)|*.*
+968	Select an item directly under a container BIN, or an action BIN. Inside a BRRES, use the model and texture editing features.	โปรดเลือกรายการที่อยู่ใต้ BIN คอนเทนเนอร์โดยตรง หรือ BIN แอ็กชัน ภายใน BRRES ใช้ฟังก์ชันแก้ไขโมเดลและเท็กซ์เจอร์ได้
+969	Replace the selected BIN item	แทนที่รายการที่เลือกใน BIN
+970	Select a container entry of the BIN. The offset table of the whole container BIN is updated automatically.	โปรดเลือกรายการคอนเทนเนอร์ของ BIN ตารางออฟเซ็ตของ BIN ทั้งหมดจะอัปเดตอัตโนมัติ
+971	Expand a container BIN and edit its internal entries. The offset table is updated automatically when saving.	โปรดขยาย BIN คอนเทนเนอร์แล้วแก้รายการภายใน ตารางออฟเซ็ตจะอัปเดตอัตโนมัติตอนบันทึก
+972	The source BIN was closed.	BIN ต้นฉบับถูกปิดแล้ว
+973	The source item was changed in another window. Reopen it.	รายการต้นฉบับถูกแก้ในหน้าต่างอื่น โปรดเปิดใหม่
+974	A file with the same name exists at the destination: 	มีไฟล์ชื่อเดียวกันอยู่ที่ปลายทาง:
+975	Folder to extract the BIN internal files to	โฟลเดอร์สำหรับแตกไฟล์ภายใน BIN
+976	Select a CHR0 in the BIN, or a BRRES that contains CHR0.	โปรดเลือก CHR0 ใน BIN หรือ BRRES ที่มี CHR0
+977	CHR0 not found.	ไม่พบ CHR0
+978	Select an MDL0 model or a container entry that contains a model.	โปรดเลือกโมเดล MDL0 หรือรายการคอนเทนเนอร์ที่มีโมเดล
+979	Select a TEX0 texture or a BRRES that contains textures. TPL can be edited with the standard tree features.	โปรดเลือกเท็กซ์เจอร์ TEX0 หรือ BRRES ที่มีเท็กซ์เจอร์ TPL แก้ไขได้ด้วยฟังก์ชันมาตรฐานของทรี
+980	No matching model	ไม่มีโมเดลที่ตรงกัน
+981	Cannot load the Dragon Knight model.	โหลดโมเดล Dragon Knight ไม่ได้
+982	????Cannot load the Dragon Knight model.	????โหลดโมเดล Dragon Knight ไม่ได้
+983	No motions.	ไม่มีโมชัน
+984	This BIN has no CHR0.	BIN นี้ไม่มี CHR0
+985	Enable CHR0 in BIN	เปิดใช้ CHR0 ใน BIN
+986	Load and convert CHR0 in BIN…	โหลดและแปลง CHR0 ใน BIN…
+987	Convert the skeleton for Super Climax Heroes models	แปลงโครงกระดูกสำหรับโมเดล Super Climax Heroes
+988	No matching model in the same BRRES as this CHR0.	ไม่มีโมเดลที่ตรงกันใน BRRES เดียวกับ CHR0 นี้
+989	No BRRES with a model.	ไม่มี BRRES ที่มีโมเดล
+990	CHR0 in BIN — play on the W model / convert for Super Climax Heroes	CHR0 ใน BIN — เล่นบนโมเดล W / แปลงสำหรับ Super Climax Heroes
+991	Open BIN…	เปิด BIN…
+992	Source FPS	FPS ต้นทาง
+993	Translation scale (0 = auto)	มาตราส่วนการเลื่อน (0 = อัตโนมัติ)
+994	Play on the matching W model	เล่นบนโมเดล W ที่ตรงกัน
+995	Play selection	เล่นที่เลือก
+996	Save selection as CHR0/SCHM…	บันทึกที่เลือกเป็น CHR0/SCHM…
+997	Save selection together as MOT…	บันทึกที่เลือกรวมเป็น MOT…
+998	Select all	เลือกทั้งหมด
+999	 CHR0. The conversion target is the model in the current model viewer.	 CHR0 เป้าหมายการแปลงคือโมเดลในตัวดูโมเดลปัจจุบัน
+1000	Select a Dragon Knight MOT / SCHM	เลือก MOT / SCHM ของ Dragon Knight
+1001	Select the original Dragon Knight model for this motion	เลือกโมเดล Dragon Knight ต้นฉบับของโมชันนี้
+1002	Dragon Knight model / FPK|*.brres;*.fpk	โมเดล / FPK ของ Dragon Knight|*.brres;*.fpk
+1003	??Cannot load the Dragon Knight model.????????????????	??โหลดโมเดล Dragon Knight ไม่ได้????????????????
+1004	Select an MDL0 in the model viewer.	โปรดเลือก MDL0 ในตัวดูโมเดล
+1005	Select a CHR0.	โปรดเลือก CHR0
+1006	No source humanoid model in the same BRRES: 	ไม่มีโมเดลมนุษย์ต้นทางใน BRRES เดียวกัน:
+1007	Matched bones 	กระดูกที่ตรงกัน
+1008	 / translation scale 	 / มาตราส่วนการเลื่อน
+1009	 / unmatched bones keep the rest pose	 / กระดูกที่ไม่ตรงคงท่าเริ่มต้น
+1010	Bone names of this model and the CHR0 do not match. Enable the Super Climax Heroes conversion.	ชื่อกระดูกของโมเดลนี้กับ CHR0 ไม่ตรงกัน โปรดเปิดการแปลงสำหรับ Super Climax Heroes
+1011	Super Climax Heroes CHR0 (*.chr0)|*.chr0|Super Climax Heroes SCHM (*.schm)|*.schm	CHR0 ของ Super Climax Heroes (*.chr0)|*.chr0|SCHM ของ Super Climax Heroes (*.schm)|*.schm
+1012	Select the CHR0 to combine.	โปรดเลือก CHR0 ที่จะรวม
+1013	Super Climax Heroes MOT (*.mot)|*.mot	MOT ของ Super Climax Heroes (*.mot)|*.mot
+1014	ID\tSource CHR0\tSource FPS\tTranslation scale	ID\tCHR0 ต้นทาง\tFPS ต้นทาง\tมาตราส่วนการเลื่อน
+1015	The MOT is too large. Select fewer items.	MOT ใหญ่เกินไป โปรดเลือกให้น้อยลง
+1016	 saved. ID map: 	 รายการบันทึกแล้ว ตารางจับคู่ ID:
+1017	Source bone missing: 	ไม่มีกระดูกต้นทาง:
+1018	A zero-scale skeleton cannot be converted.	โครงกระดูกที่มีมาตราส่วนเป็นศูนย์แปลงไม่ได้
+1019	Cannot determine the body scale automatically. Specify the translation scale manually.	ระบุมาตราส่วนร่างกายอัตโนมัติไม่ได้ โปรดระบุมาตราส่วนการเลื่อนเอง
+1020	Choose a Super Climax Heroes humanoid model as the conversion target.	โปรดเลือกโมเดลมนุษย์ของ Super Climax Heroes เป็นเป้าหมายการแปลง
+1021	Source FPS must be 1 to 240.	FPS ต้นทางต้องอยู่ระหว่าง 1 ถึง 240
+1022	Exceeds the number of frames that can be converted.	เกินจำนวนเฟรมที่แปลงได้
+1023	Bone matches for the hips and limbs are insufficient. Check the source model and bone mapping.	การจับคู่กระดูกของสะโพกและแขนขาไม่เพียงพอ โปรดตรวจโมเดลต้นทางและการจับคู่กระดูก
+1024	The converted data is too large. Raise the source FPS to reduce frames.	ข้อมูลที่แปลงใหญ่เกินไป โปรดเพิ่ม FPS ต้นทางเพื่อลดจำนวนเฟรม
+1025	This CHR0 has no curves for matching humanoid bones.	CHR0 นี้ไม่มีเส้นโค้งของกระดูกมนุษย์ที่ตรงกัน
+1026	Invalid translation scale.	มาตราส่วนการเลื่อนไม่ถูกต้อง
+1027	The converted pose is not finite.	ท่าหลังแปลงไม่ใช่ค่าที่มีค่าจำกัด

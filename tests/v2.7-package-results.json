@@ -1,0 +1,11 @@
+﻿{
+    "status":  "PASS",
+    "version":  "2.7.0.0",
+    "entries":  960,
+    "bytes":  13772928,
+    "exeSHA256":  "09119B0C7F6F5BE149703AD4670FD29A4A214B10BBEDD65D6A50F39CC39FC36A",
+    "zipSHA256":  "BD26D369E5842F1E8D659732162B5CEB358BE5CC59ED8AF71BD1C1C0C18EEA9F",
+    "allEntriesReadable":  true,
+    "gameAssetsAbsent":  true,
+    "thaiExecutableUnchanged":  true
+}

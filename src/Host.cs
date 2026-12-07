@@ -15,7 +15,7 @@ using BrawlLib.SSBB.ResourceNodes;
 #if THAI
 [assembly: AssemblyVersion("1.4.0.0")]
 #else
-[assembly: AssemblyVersion("2.7.0.0")]
+[assembly: AssemblyVersion("2.8.0.0")]
 #endif
 namespace SCHtool {
  public static class Host {
@@ -37,7 +37,7 @@ namespace SCHtool {
     bool motionSmoke=args.Length>0&&(args[0]=="--mot-smoke"||editSmoke);
     bool binSmoke=false;bool chrSmoke=false;
 #if !THAI
-    chrSmoke=args.Length>0&&(args[0]=="--parts-smoke"||args[0]=="--chrsel-smoke"||args[0]=="--command-close-smoke"||args[0]=="--command-smoke"||args[0]=="--sound-smoke"||args[0]=="--close-smoke"||args[0]=="--combat-smoke"||args[0]=="--display-smoke"||args[0]=="--scn-smoke"||args[0]=="--woriginal-smoke"||args[0]=="--wchr0-smoke"||args[0]=="--dktransfer-smoke");
+    chrSmoke=args.Length>0&&(args[0]=="--parts-smoke"||args[0]=="--language-smoke"||args[0]=="--chrsel-smoke"||args[0]=="--command-close-smoke"||args[0]=="--command-smoke"||args[0]=="--sound-smoke"||args[0]=="--close-smoke"||args[0]=="--combat-smoke"||args[0]=="--display-smoke"||args[0]=="--scn-smoke"||args[0]=="--woriginal-smoke"||args[0]=="--wchr0-smoke"||args[0]=="--dktransfer-smoke");
     binSmoke=args.Length>0&&args[0]=="--wbin-smoke";
 #endif
     bool smoke=args.Length>0&&(args[0]=="--smoke"||motionSmoke||binSmoke||chrSmoke);
@@ -59,8 +59,8 @@ namespace SCHtool {
     Program.GetField("AssemblyTitleFull",Static).SetValue(null,"SCHtool 1.4 — ภาษาไทย — ตัวแก้ไข MOT ของ SCH / Dragon Knight");
     Program.GetField("AssemblyTitleShort",Static).SetValue(null,"SCHtool 1.4 TH");
 #else
-    Program.GetField("AssemblyTitleFull",Static).SetValue(null,"SCHtool 2.7 — SCH / Dragon Knight / Climax Heroes W BIN Editor");
-    Program.GetField("AssemblyTitleShort",Static).SetValue(null,"SCHtool 2.7");
+    Program.GetField("AssemblyTitleFull",Static).SetValue(null,"SCHtool 2.8 — SCH / Dragon Knight / Climax Heroes W BIN Editor");
+    Program.GetField("AssemblyTitleShort",Static).SetValue(null,"SCHtool 2.8");
 #endif
     var settings=typeof(MainForm).Assembly.GetType("BrawlCrate.Properties.Settings");var instance=settings.GetProperty("Default",Static).GetValue(null,null);settings.GetProperty("UpdateAutomatically").SetValue(instance,false,null);
     if(smoke)settings.GetProperty("APIEnabled").SetValue(instance,true,null);
@@ -68,6 +68,9 @@ namespace SCHtool {
 #if THAI
     // BrawlCrate sets WinForms exception policy during initialization. Install hooks afterwards.
     ThaiLocalization.Start();
+#else
+    // Display language (Japanese default / English / Thai). Automated tests use Japanese unless SCHTOOL_LANGUAGE is set.
+    {string language=smoke?(Environment.GetEnvironmentVariable("SCHTOOL_LANGUAGE")??"ja"):UiLocalization.Saved;if(language!="ja")UiLocalization.Start(language);}
 #endif
     form.FormClosing+=(s,e)=>{if(!MotionWorkbench.CloseAll())e.Cancel=true;};
     if(smoke && !(bool)typeof(MainForm).Assembly.GetType("BrawlCrate.API.BrawlAPIInternal").GetProperty("PythonEnabled",Static).GetValue(null,null))throw new InvalidOperationException("BrawlAPI Python initialization failed");
@@ -107,7 +110,8 @@ namespace SCHtool {
     WBinUi.Install(form,menu);
     CombatIntegration.Install(menu,()=>Root);SoundIntegration.Install(menu,()=>Root);CommandIntegration.Install(menu,()=>Root);ChrselIntegration.Install(menu,()=>Root);form.FormClosing+=(s,e)=>{if(!e.Cancel&&!ChrselIntegration.CloseAll())e.Cancel=true;if(!e.Cancel&&!CommandIntegration.CloseAll())e.Cancel=true;if(!e.Cancel&&!SoundIntegration.CloseAll())e.Cancel=true;};
     form.FormClosing+=(s,e)=>{if(!e.Cancel&&!CombatIntegration.CloseAll())e.Cancel=true;};
-    if(chrSmoke)form.Shown+=(s,e)=>form.BeginInvoke((Action)(()=>{if(args[0]=="--parts-smoke")ModelPartsGuiTests.Run(form,args[1],args[2]);else if(args[0]=="--chrsel-smoke")ChrselGuiTests.Run(form,Root);else if(args[0]=="--command-close-smoke")CommandCloseTests.Run(form,args[1]);else if(args[0]=="--command-smoke")CommandGuiTests.Run(form,Root,args[2],args.Length>3?args[3]:null);else if(args[0]=="--sound-smoke")SoundGuiTests.Run(form,Root,args[2],args[3]);else if(args[0]=="--close-smoke")FpkCloseTests.Run(form,args[1]);else if(args[0]=="--combat-smoke")CombatGuiTests.Run(form,Root);else if(args[0]=="--display-smoke")ModelDisplayTests.Run(form,Root);else if(args[0]=="--scn-smoke")ScnCameraTests.Run(form,args[1],args[2],args[3]);else if(args[0]=="--woriginal-smoke")WChr0GuiTest.RunOriginal(args[1],Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"SCHtool-woriginal-gui"));else WChr0GuiTest.Run(args[0]=="--dktransfer-smoke"?new[]{args[2],args[1],Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"SCHtool-dktransfer-gui"),args[3]}:new[]{args[2],args[1],Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"SCHtool-chr0-gui")});}));
+    UiLocalization.InstallMenu(sch,form);MenuOverflow.Install(menu);
+    if(chrSmoke)form.Shown+=(s,e)=>form.BeginInvoke((Action)(()=>{if(args[0]=="--parts-smoke")ModelPartsGuiTests.Run(form,args[1],args[2]);else if(args[0]=="--language-smoke")LanguageGuiTests.Run(form,Root);else if(args[0]=="--chrsel-smoke")ChrselGuiTests.Run(form,Root);else if(args[0]=="--command-close-smoke")CommandCloseTests.Run(form,args[1]);else if(args[0]=="--command-smoke")CommandGuiTests.Run(form,Root,args[2],args.Length>3?args[3]:null);else if(args[0]=="--sound-smoke")SoundGuiTests.Run(form,Root,args[2],args[3]);else if(args[0]=="--close-smoke")FpkCloseTests.Run(form,args[1]);else if(args[0]=="--combat-smoke")CombatGuiTests.Run(form,Root);else if(args[0]=="--display-smoke")ModelDisplayTests.Run(form,Root);else if(args[0]=="--scn-smoke")ScnCameraTests.Run(form,args[1],args[2],args[3]);else if(args[0]=="--woriginal-smoke")WChr0GuiTest.RunOriginal(args[1],Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"SCHtool-woriginal-gui"));else WChr0GuiTest.Run(args[0]=="--dktransfer-smoke"?new[]{args[2],args[1],Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"SCHtool-dktransfer-gui"),args[3]}:new[]{args[2],args[1],Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"SCHtool-chr0-gui")});}));
     if(binSmoke)form.Shown+=(s,e)=>form.BeginInvoke((Action)(()=>WBinGuiSmoke.Run(form,args[1],args[2])));
 #endif
     if(fileArgument!=null){if(Path.GetExtension(fileArgument).Equals(".fpk",StringComparison.OrdinalIgnoreCase))FpkArchive.Parse(File.ReadAllBytes(fileArgument));Call("Open",new[]{typeof(string)},fileArgument);}

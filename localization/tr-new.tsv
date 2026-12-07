@@ -1,0 +1,95 @@
+267	Tag entry	เปิดตัวแบบแท็ก
+268	Round win	ชนะยก
+269	Match end (not a win)	จบการต่อสู้ (ไม่ใช่ชนะ)
+270	Hit / down / recovery	โดนโจมตี / ล้ม / ตั้งหลัก
+271	Sound "	เสียง "
+272	Motion only characters with form changes have (021A–021C)	โมชันที่มีเฉพาะตัวละครที่เปลี่ยนฟอร์มได้ (021A–021C)
+273	Used by the form change action	ใช้ในแอ็กชันเปลี่ยนฟอร์ม
+274	Used by the entry action	ใช้ในแอ็กชันเปิดตัว
+275	Entry voice	เสียงพูดตอนเปิดตัว
+276	Used by the win action	ใช้ในแอ็กชันชนะ
+277	Used by the match-end (not win) action	ใช้ในแอ็กชันจบการต่อสู้ (ไม่ใช่ชนะ)
+278	Used by basic actions	ใช้ในแอ็กชันพื้นฐาน
+279	Super move MOT (0030.mot)	MOT ท่าไม้ตาย (0030.mot)
+280	Used by the super move action	ใช้ในแอ็กชันท่าไม้ตาย
+281	Command technique	ท่าจากคำสั่ง
+282	Used by hit/down actions	ใช้ในแอ็กชันโดนโจมตี/ล้ม
+283	Not called from the SEQ	ไม่ถูกเรียกจาก SEQ
+284	No clue for a category	ไม่มีข้อมูลพอสำหรับจัดหมวด
+285	Category: all	หมวดหมู่: ทั้งหมด
+286	▶ Play (with synced SE / voice)	▶ เล่น (พร้อม SE / เสียงพูดแบบซิงก์)
+287	Change category…	เปลี่ยนหมวดหมู่…
+289	Add common FPK / MOT…	เพิ่ม FPK / MOT ทั่วไป…
+291	Display name (saved by the tool)	ชื่อที่แสดง (บันทึกในเครื่องมือ)
+292	Used in	ใช้ใน
+293	SE / voice	SE / เสียงพูด
+294	Source MOT	MOT ต้นทาง
+295	Reason	เหตุผล
+296	Shows all motions of this character and the common motions. Categories are estimated automatically from how the SEQ uses them and from voice names. If wrong, fix them with [Change category…] (saved by the tool).	แสดงโมชันทั้งหมดของตัวละครนี้และโมชันทั่วไป หมวดหมู่ประเมินอัตโนมัติจากการใช้งานใน SEQ และชื่อเสียงพูด หากไม่ถูกต้องแก้ได้ด้วย [เปลี่ยนหมวดหมู่…] (บันทึกในเครื่องมือ)
+297	Set manually	ตั้งเอง
+298	Other action	แอ็กชันอื่น
+300	Form change (chosen at run time)	เปลี่ยนฟอร์ม (เลือกตอนรันไทม์)
+304	Select a motion.	โปรดเลือกโมชัน
+306	The game chooses the form change motion at run time, so which sound plays at which frame cannot be determined (timing unknown, not played)	เกมเลือกโมชันเปลี่ยนฟอร์มตอนรันไทม์ จึงระบุไม่ได้ว่าเสียงไหนดังที่เฟรมใด (ไม่ทราบจังหวะ ไม่เล่น)
+307	This motion is not called from the SEQ, so there is no sound to play	โมชันนี้ไม่ถูกเรียกจาก SEQ จึงไม่มีเสียงให้เล่น
+308	  SE/voice: not played because the timing is unknown	  SE/เสียงพูด: ไม่เล่นเพราะไม่ทราบจังหวะ
+309	Motion category	หมวดหมู่โมชัน
+310	Back to automatic (	กลับเป็นอัตโนมัติ (
+311	)	)
+312	Save to the tool	บันทึกในเครื่องมือ
+567	Origin (not attached)	จุดกำเนิด (ไม่ติด)
+568	 (attachment bone missing)	 (ไม่มีกระดูกที่จะติด)
+569	Left hand	มือซ้าย
+570	Right hand	มือขวา
+571	Both hands	สองมือ
+572	Reset both hand shapes to the default (shape 0)	รีเซ็ตรูปมือทั้งสองเป็นค่าเริ่มต้น (รูป 0)
+573	 shape 	 รูป
+574	 (decided at run time)	 (กำหนดตอนรันไทม์)
+575	Visible parts / extra models…	ชิ้นส่วนที่แสดง / โมเดลเพิ่มเติม…
+576	The model viewer is not open.	ตัวดูโมเดลไม่ได้เปิดอยู่
+577	: not applied because the shape is decided at run time	: ไม่นำไปใช้เพราะรูปกำหนดตอนรันไทม์
+578	: not applied because the timing is unknown	: ไม่นำไปใช้เพราะไม่ทราบจังหวะ
+579	Visibility: as in the model file	การแสดงผล: ตามไฟล์โมเดล
+580	Hand swap parts: game rules	ชิ้นส่วนมือ: ตามกฎของเกม
+581	Visibility: game rules	การแสดงผล: ตามกฎของเกม
+582	 (hand shapes of this technique 	 (รูปมือของท่านี้
+583	 applied)	 รายการที่ใช้)
+585	 / extra models 	 / โมเดลเพิ่มเติม
+586	Open a model first.	โปรดเปิดโมเดลก่อน
+587	The model's FPK has no 	FPK ของโมเดลไม่มี
+588	.
+589	The extra model file does not exist.	ไม่มีไฟล์โมเดลเพิ่มเติม
+590	 has no 	 ไม่มี
+591	 cannot be loaded as BRRES.	 โหลดเป็น BRRES ไม่ได้
+592	 has no model (MDL0).	 ไม่มีโมเดล (MDL0)
+593	Cannot load the saved extra model: 	โหลดโมเดลเพิ่มเติมที่บันทึกไว้ไม่ได้:
+594	Use the same visibility rules as the game (recommended)	ใช้กฎการแสดงผลแบบเดียวกับเกม (แนะนำ)
+595	Visible parts / extra models	ชิ้นส่วนที่แสดง / โมเดลเพิ่มเติม
+596	Hand swap parts (L_HAND/R_HAND) show only one at a time, as in the game. Playing from the command list also applies the technique's hand shapes. Weapon and other parts are switched manually because the game's switching conditions are not analysed.	ชิ้นส่วนมือ (L_HAND/R_HAND) แสดงทีละชิ้นเหมือนในเกม เมื่อเล่นจากรายการคำสั่งจะใช้รูปมือของท่าด้วย ชิ้นส่วนอาวุธและอื่น ๆ สลับเองเพราะยังไม่ได้วิเคราะห์เงื่อนไขการสลับของเกม
+597	Part	ชิ้นส่วน
+598	Current visibility	การแสดงผลปัจจุบัน
+599	Auto	อัตโนมัติ
+600	Always show	แสดงเสมอ
+601	Always hide	ซ่อนเสมอ
+602	Add BRRES from the same FPK…	เพิ่ม BRRES จาก FPK เดียวกัน…
+603	Add from file…	เพิ่มจากไฟล์…
+604	Attachment bone	กระดูกที่จะติด
+605	Detach	ถอด
+606	Extra models (weapons, items, etc. Settings are saved and loaded automatically next time)	โมเดลเพิ่มเติม (อาวุธ ของถือ ฯลฯ การตั้งค่าจะบันทึกและโหลดอัตโนมัติครั้งต่อไป)
+607	(origin, not attached)	(จุดกำเนิด ไม่ติด)
+608	There is no BRRES to add in the model's FPK. Use [Add from file…].	ไม่มี BRRES ที่เพิ่มได้ใน FPK ของโมเดล โปรดใช้ [เพิ่มจากไฟล์…]
+609	BRRES to add	BRRES ที่จะเพิ่ม
+611	This FPK has no BRRES.	FPK นี้ไม่มี BRRES
+612	Weapon / item (switching conditions not analysed)	อาวุธ / ของถือ (ยังไม่ได้วิเคราะห์เงื่อนไขการสลับ)
+613	Body	ตัว
+614	Show	แสดง
+615	Hide	ซ่อน
+616	Hand shapes of this technique: 	รูปมือของท่านี้:
+617	both→0	สองมือ→0
+618	L	ซ
+619	R	ข
+620	F)	F)
+621	Unsupported: automatic switching of weapon/item parts (obj00 etc.). Set show/hide in [Setting] if needed.	ไม่รองรับ: การสลับชิ้นส่วนอาวุธ/ของถือ (obj00 ฯลฯ) อัตโนมัติ ตั้งแสดง/ซ่อนได้ที่ [ค่า] หากจำเป็น
+622	Unsupported: animation of the extra model itself (it only follows its attachment).	ไม่รองรับ: แอนิเมชันของโมเดลเพิ่มเติมเอง (แค่เคลื่อนตามจุดที่ติด)
+635	No MOT bones match the model.	ไม่มีกระดูก MOT ที่ตรงกับโมเดล
+1108	ID\tSource CHR0\tSource FPS\tTranslation scale	ID\tCHR0 ต้นทาง\tFPS ต้นทาง\tมาตราส่วนการเลื่อน

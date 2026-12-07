@@ -1,0 +1,260 @@
+0	This is not a character select SEQ.	นี่ไม่ใช่ SEQ ของหน้าเลือกตัวละคร
+1	The character info table was not found. This may not be a character select SEQ.	ไม่พบตารางข้อมูลตัวละคร อาจไม่ใช่ SEQ ของหน้าเลือกตัวละคร
+2	The character order table was not found.	ไม่พบตารางลำดับตัวละคร
+3	Slot number is out of range.	หมายเลขช่องอยู่นอกช่วง
+4	The order count or values are invalid.	จำนวนหรือค่าของลำดับไม่ถูกต้อง
+5	Character Select	เลือกตัวละคร
+6	Edit character select order…	แก้ไขลำดับหน้าเลือกตัวละคร…
+7	Swap mode (exchange with drop target)	โหมดสลับ (สลับกับช่องที่วาง)
+8	Show details	แสดงรายละเอียด
+9	SCHtool — Character select order	SCHtool — ลำดับหน้าเลือกตัวละคร
+10	Load the open FPK	โหลด FPK ที่เปิดอยู่
+11	Open FPK…	เปิด FPK…
+12	Undo (Ctrl+Z)	เลิกทำ (Ctrl+Z)
+13	Redo (Ctrl+Y)	ทำซ้ำ (Ctrl+Y)
+14	Restore the loaded order	คืนค่าลำดับตอนโหลด
+15	Character names…	ชื่อตัวละคร…
+16	Apply to the source FPK	นำไปใช้กับ FPK ต้นฉบับ
+17	Save FPK as…	บันทึก FPK เป็น…
+18	Drag an icon and drop it on the target slot (characters in between shift by one; swap mode exchanges the two). Arrow keys select, Ctrl+arrow swaps with the neighbour. Laid out in 3 rows like the game, filled column by column from the left.	ลากไอคอนไปวางที่ช่องปลายทาง (ตัวละครระหว่างนั้นจะเลื่อนทีละช่อง โหมดสลับจะสลับสองตัว) ปุ่มลูกศรเพื่อเลือก Ctrl+ลูกศรเพื่อสลับกับช่องข้างเคียง เรียง 3 แถวเหมือนในเกม เติมทีละคอลัมน์จากซ้าย
+19	Warnings	คำเตือน
+20	Discard the unsaved reordering?	ละทิ้งการจัดลำดับที่ยังไม่บันทึกหรือไม่?
+21	Open 2d/chrsel/0000.fpk in the main window and press [Load the open FPK], or choose [Open FPK…].	เปิด 2d/chrsel/0000.fpk ในหน้าหลักแล้วกด [โหลด FPK ที่เปิดอยู่] หรือเลือก [เปิด FPK…]
+22	Load the character select FPK.	โปรดโหลด FPK ของหน้าเลือกตัวละคร
+23	Character select FPK|*.fpk	FPK หน้าเลือกตัวละคร|*.fpk
+24	Cannot load the FPK.	โหลด FPK ไม่ได้
+25	Open an FPK in the main window.	โปรดเปิด FPK ในหน้าหลัก
+26	Open an FPK.	โปรดเปิด FPK
+27	This FPK has no character select data (2d/chrsel/0000.seq). Open fpack/2d/chrsel/0000.fpk.	FPK นี้ไม่มีข้อมูลหน้าเลือกตัวละคร (2d/chrsel/0000.seq) โปรดเปิด fpack/2d/chrsel/0000.fpk
+28	 (	 (
+29	 slot, 	 ช่อง,
+30	 column)	 คอลัมน์)
+31	Random	สุ่ม
+32	No name	ยังไม่มีชื่อ
+33	(	(
+34	)	)
+35	 col, 	 คอลัมน์,
+36	Icon image not found (missing reference or empty slot)	ไม่พบภาพไอคอน (ไม่มีปลายทางอ้างอิงหรือเป็นช่องว่าง)
+37	: no icon image reference. The slot may be empty or the image was not added.	: ไม่มีการอ้างอิงภาพไอคอน อาจเป็นช่องว่างหรือยังไม่ได้เพิ่มภาพ
+38	No internal ID set	ไม่ได้ตั้ง ID ภายใน
+39	: internal ID is 0 (possibly an empty slot).	: ID ภายในเป็น 0 (อาจเป็นช่องว่าง)
+40	: 	:
+41	. Register a name with [Character names…].	 ลงทะเบียนชื่อได้ที่ [ชื่อตัวละคร…]
+42	The same character is in several slots	ตัวละครเดียวกันอยู่หลายช่อง
+43	Duplicate: 	ซ้ำ:
+44	 is in 	 อยู่ใน
+45	, 	,
+46	.
+47	Internal ID 	ID ภายใน
+48	 is shared with another character	 ซ้ำกับตัวละครอื่น
+49	Duplicate ID: 	ID ซ้ำ:
+50	 is used by 	 ถูกใช้โดย
+51	.
+52	Characters not in the order: 	ตัวละครที่ไม่อยู่ในลำดับ:
+53	 (internal ID 	 (ID ภายใน
+54	Top row	แถวบน
+55	Middle row	แถวกลาง
+56	Bottom row	แถวล่าง
+57	No problems found.	ไม่พบปัญหา
+58	There is unsaved reordering.	มีการจัดลำดับที่ยังไม่บันทึก
+59	Saved / no changes.	บันทึกแล้ว / ไม่มีการเปลี่ยนแปลง
+60	  Slots moved since loading: 	  ช่องที่ย้ายตั้งแต่โหลด:
+61	  Warnings: 	  คำเตือน:
+62	Slot: No.	ช่อง: No.
+63	Internal ID: 	ID ภายใน:
+64	Random select	เลือกแบบสุ่ม
+65	Position when loaded: No.	ตำแหน่งตอนโหลด: No.
+66	— Details —	— รายละเอียด —
+67	Info table row: 	แถวตารางข้อมูล:
+68	 (SEQ 0x	 (SEQ 0x
+69	Event code: 0x	รหัสอีเวนต์: 0x
+70	Face image key: 0x	คีย์ภาพใบหน้า: 0x
+71	Series image key: 0x	คีย์ภาพซีรีส์: 0x
+72	Order table: SEQ 0x	ตารางลำดับ: SEQ 0x
+73	 (the working copy right after it is updated too)	 (สำเนาทำงานที่ตามมาก็อัปเดตด้วย)
+74	Select a character.	โปรดเลือกตัวละคร
+75	The random slot cannot be renamed.	เปลี่ยนชื่อช่องสุ่มไม่ได้
+76	Without an icon image the character cannot be identified.	ไม่มีภาพไอคอน จึงระบุตัวละครไม่ได้
+77	Character name (	ชื่อตัวละคร (
+78	Shared with the character names of the HP/Damage window. Leave empty to restore the built-in name.	ใช้ร่วมกับชื่อตัวละครในหน้า HP/ดาเมจ เว้นว่างเพื่อกลับไปใช้ชื่อในตัว
+79	Save	บันทึก
+80	The source FPK was closed or changed in another window. Reload it.	FPK ต้นฉบับถูกปิดหรือถูกแก้ไขในหน้าต่างอื่น โปรดโหลดใหม่
+81	Could not re-read the FPK to save: 	อ่าน FPK ที่จะบันทึกซ้ำไม่ได้:
+82	The number of files in the FPK changes (	จำนวนไฟล์ใน FPK เปลี่ยนไป (
+83	).	)
+84	File names or attributes change: 	ชื่อไฟล์หรือแอตทริบิวต์เปลี่ยนไป:
+85	Files unrelated to the reordering change: 	ไฟล์ที่ไม่เกี่ยวกับการจัดลำดับเปลี่ยนไป:
+86	The size of the character select SEQ changes.	ขนาดของ SEQ หน้าเลือกตัวละครเปลี่ยนไป
+87	The order cannot be read back correctly from the saved data. Saving was cancelled.	อ่านลำดับจากข้อมูลที่บันทึกกลับมาไม่ถูกต้อง จึงยกเลิกการบันทึก
+88
+89	 bytes other than the order change (first at SEQ 0x	 ไบต์นอกเหนือจากลำดับเปลี่ยนไป (ตำแหน่งแรก SEQ 0x
+90	Changes other than the reordering were found.\n\n	พบการเปลี่ยนแปลงที่ไม่ใช่การจัดลำดับ\n\n
+91	\n…and 	\n…และอีก
+92	 more	 รายการ
+93	\n\nSave anyway?	\n\nบันทึกต่อหรือไม่?
+94	The character select SEQ was not found.	ไม่พบ SEQ ของหน้าเลือกตัวละคร
+95	Cannot overwrite the open source FPK. Save under another name or use [Apply to the source FPK].	เขียนทับ FPK ต้นฉบับที่เปิดอยู่ไม่ได้ โปรดบันทึกเป็นชื่ออื่นหรือใช้ [นำไปใช้กับ FPK ต้นฉบับ]
+96	Saved: 	บันทึกแล้ว:
+97	 (the previous file is kept as .bak)	 (ไฟล์ก่อนเขียนทับเก็บไว้เป็น .bak)
+98	Available when loaded from the FPK open in the main window.	ใช้ได้เมื่อโหลดจาก FPK ที่เปิดในหน้าหลัก
+99	No changes.	ไม่มีการเปลี่ยนแปลง
+100	Applied to the FPK. Save the FPK in the main window (a .bak is created when overwriting).	นำไปใช้กับ FPK แล้ว โปรดบันทึก FPK ในหน้าหลัก (สร้าง .bak เมื่อเขียนทับ)
+101	Load a character select FPK to show its order here.	โหลด FPK หน้าเลือกตัวละครเพื่อแสดงลำดับที่นี่
+102	No image	ไม่มีภาพ
+103	 / row 	 / แถว
+104	HP setting 	ค่า HP
+105	Cinematic setting 	ค่าฉาก
+106	Attack setting 	ค่าการโจมตี
+107	This is not a supported Super Climax Heroes character SEQ.	นี่ไม่ใช่ SEQ ตัวละคร Super Climax Heroes ที่รองรับ
+108	The SEQ initialisation command position is invalid.	ตำแหน่งคำสั่งเริ่มต้นของ SEQ ไม่ถูกต้อง
+109	Cannot determine the range of the HP table.	ระบุช่วงของตาราง HP ไม่ได้
+110	Max HP (base)	HP สูงสุด (ค่าพื้นฐาน)
+111	Other / common	อื่น ๆ / ทั่วไป
+112	Super move / cinematic	ท่าไม้ตาย / ฉาก
+113	No confirmed HP or base damage settings.	ไม่มีค่า HP หรือดาเมจพื้นฐานที่ยืนยันแล้ว
+114	Shared: 	ใช้ร่วม:
+115	Weak attack	โจมตีเบา
+116	Strong attack	โจมตีหนัก
+117	Special moves	ท่าพิเศษ
+118	The setting items do not match.	รายการค่าไม่ตรงกัน
+119	Max HP must be 1 to 10000000.	HP สูงสุดต้องอยู่ระหว่าง 1 ถึง 10000000
+120	Base damage must be 0 to 1000000.	ดาเมจพื้นฐานต้องอยู่ระหว่าง 0 ถึง 1000000
+121	Special calculation settings cannot be changed directly.	ค่าที่ใช้การคำนวณพิเศษแก้ไขโดยตรงไม่ได้
+122	Unconfirmed	ยังไม่ยืนยัน
+123	Names are saved by the tool. Leave empty to restore the default.	ชื่อจะบันทึกไว้ในเครื่องมือ เว้นว่างเพื่อกลับเป็นค่าเริ่มต้น
+124	Cancel	ยกเลิก
+125	Character name	ชื่อตัวละคร
+126	Select an attack that has a referenced action.	โปรดเลือกการโจมตีที่มีแอ็กชันอ้างอิง
+127	Technique name — Action 	ชื่อท่า — Action
+128	Model / FPK / BRRES|*.fpk;*.brres;*.mdl0;*.bin|All files|*.*	โมเดล / FPK / BRRES|*.fpk;*.brres;*.mdl0;*.bin|ไฟล์ทั้งหมด|*.*
+129	Nothing to select.	ไม่มีรายการให้เลือก
+130	Select	เลือก
+131	Super Climax Heroes MOT|*.mot	MOT ของ Super Climax Heroes|*.mot
+132	Available when loaded from an FPK.	ใช้ได้เมื่อโหลดจาก FPK
+133	Select the MOT to play in the FPK	เลือก MOT ใน FPK ที่จะเล่น
+134	Select an attack row to play.	โปรดเลือกแถวการโจมตีที่จะเล่น
+135	Character MOT used for playback	MOT ตัวละครที่ใช้เล่น
+136	Match unconfirmed — choose the motion to check manually	ยังไม่ยืนยันการจับคู่ — เลือกโมชันเองเพื่อตรวจ
+137	The matching ID is not in this MOT — choose manually	ไม่มี ID ที่ตรงกันใน MOT นี้ — เลือกเอง
+138	Playing: 	กำลังเล่น:
+139	 / attack setting 	 / ค่าการโจมตี
+140	. Switch between branch candidates in the list above.	 สลับตัวเลือกสาขาได้ที่รายการด้านบน
+141	HP / Damage	HP / ดาเมจ
+142	Edit character HP and damage…	แก้ไข HP และดาเมจของตัวละคร…
+143	Super Climax Heroes — Max HP and base damage	Super Climax Heroes — HP สูงสุดและดาเมจพื้นฐาน
+144	Open FPK / SEQ…	เปิด FPK / SEQ…
+145	Save selected SEQ…	บันทึก SEQ ที่เลือก…
+146	Save list as CSV…	บันทึกรายการเป็น CSV…
+147	Undo	เลิกทำ
+148	Redo	ทำซ้ำ
+149	Restore loaded values	คืนค่าตอนโหลด
+150	Category	หมวดหมู่
+151	All	ทั้งหมด
+152	ID / setting no. / name	ID / หมายเลขค่า / ชื่อ
+153	Motion candidates	โมชันที่เป็นไปได้
+154	Play selected motion	เล่นโมชันที่เลือก
+155	Open model…	เปิดโมเดล…
+156	Technique name…	ชื่อท่า…
+157	Select MOT in FPK…	เลือก MOT ใน FPK…
+158	Specify another MOT…	ระบุ MOT อื่น…
+159	Back to MOT in FPK	กลับไปใช้ MOT ใน FPK
+160	HP setting row	แถวค่า HP
+161	Before	ก่อนแก้
+162	Change	เปลี่ยนแปลง
+163	Setting no.	หมายเลขค่า
+164	Reference category	หมวดอ้างอิง
+165	Referenced action ID	ID แอ็กชันอ้างอิง
+166	Base damage	ดาเมจพื้นฐาน
+167	Command multiplier	ตัวคูณคำสั่ง
+168	% of selected HP	% ของ HP ที่เลือก
+169	SEQ position	ตำแหน่ง SEQ
+170	Attack name	ชื่อการโจมตี
+171	Technique name	ชื่อท่า
+172	\nDetails: SCHtool-error.log	\nรายละเอียด: SCHtool-error.log
+173	Load a character FPK or SEQ first.	โปรดโหลด FPK หรือ SEQ ของตัวละครก่อน
+174	Discard unsaved HP/damage changes?	ละทิ้งการแก้ HP/ดาเมจที่ยังไม่บันทึกหรือไม่?
+175	Open a character FPK first.	โปรดเปิด FPK ของตัวละครก่อน
+176	No matching character SEQ. Choose an FPK from the character's chr folder.	ไม่มี SEQ ตัวละครที่ตรงกัน โปรดเลือก FPK จากโฟลเดอร์ chr ของตัวละคร
+177	Super Climax Heroes FPK / SEQ|*.fpk;*.seq	FPK / SEQ ของ Super Climax Heroes|*.fpk;*.seq
+178	Cannot load the file.	โหลดไฟล์ไม่ได้
+179	Enter an integer.	โปรดใส่จำนวนเต็ม
+180	Values are saved to the FPK/SEQ; names are saved automatically to the tool settings. / 	ค่าตัวเลขบันทึกลง FPK/SEQ ส่วนชื่อบันทึกอัตโนมัติในค่าของเครื่องมือ /
+181	Unsaved value changes	มีค่าตัวเลขที่ยังไม่บันทึก
+182	Values saved	บันทึกค่าตัวเลขแล้ว
+183	Not changed because it uses a special calculation.	ไม่เปลี่ยนเพราะใช้การคำนวณพิเศษ
+184	Unsaved changes / 	มีการเปลี่ยนแปลงที่ยังไม่บันทึก /
+185	Settings / damage 	ค่า / ดาเมจ
+186	Setting	ค่า
+187	 / unsupported dynamic settings 	 / ค่าแบบไดนามิกที่ไม่รองรับ
+188	\nThese are base values before scaling. Combo scaling, power-ups and branches change the actual damage. Reference category and IDs are related candidates from static analysis.	\nเป็นค่าพื้นฐานก่อนปรับ ดาเมจจริงเปลี่ยนตามการลดค่าคอมโบ การเพิ่มพลัง และเงื่อนไข หมวดอ้างอิงและ ID เป็นตัวเลือกที่เกี่ยวข้องจากการวิเคราะห์แบบสถิต
+189	Special	พิเศษ
+190	Max HP and single-hit base damage	HP สูงสุดและดาเมจพื้นฐานต่อครั้ง
+191	Max HP  	HP สูงสุด
+192	Special calculation	การคำนวณพิเศษ
+193	Grey: before / Red: edited / Green: selected max HP	เทา: ก่อนแก้ / แดง: หลังแก้ / เขียว: HP สูงสุดที่เลือก
+194	The source file was closed. You can save as a separate SEQ.	ไฟล์ต้นฉบับถูกปิดแล้ว บันทึกเป็น SEQ แยกได้
+195	The source SEQ was changed in another window. Save the selected SEQ under another name.	SEQ ต้นฉบับถูกแก้ในหน้าต่างอื่น โปรดบันทึก SEQ ที่เลือกเป็นชื่ออื่น
+196	Available when loaded from the FPK in the main window.	ใช้ได้เมื่อโหลดจาก FPK ในหน้าหลัก
+197	Applied to the source FPK tree. Save the FPK in the main window.	นำไปใช้กับโครงสร้าง FPK ต้นฉบับแล้ว โปรดบันทึก FPK ในหน้าหลัก
+198	Save under another file name. The source FPK can be saved from the main window after applying.	โปรดบันทึกเป็นชื่อไฟล์อื่น FPK ต้นฉบับบันทึกได้จากหน้าหลักหลังนำไปใช้
+199	The source SEQ item was not found.	ไม่พบรายการ SEQ ต้นฉบับ
+200	SEQ,Type,Setting no.,Reference category,Referenced action ID,Value,Before,SEQ position,Character name,Attack name,Technique name	SEQ,ประเภท,หมายเลขค่า,หมวดอ้างอิง,ID แอ็กชันอ้างอิง,ค่า,ก่อนแก้,ตำแหน่ง SEQ,ชื่อตัวละคร,ชื่อการโจมตี,ชื่อท่า
+201	Common input condition	เงื่อนไขการกดทั่วไป
+202	Input condition 23=	เงื่อนไขการกด 23=
+203	 / power-up condition 21=	 / เงื่อนไขเพิ่มพลัง 21=
+204	 / input window 	 / ช่วงรับคำสั่ง
+205	 / derivation flag 0x	 / แฟล็กการต่อท่า 0x
+206	Weak button combo	คอมโบปุ่มเบา
+207	Strong button combo	คอมโบปุ่มหนัก
+208	Special button combo	คอมโบปุ่มท่าพิเศษ
+209	Derived combo	คอมโบต่อท่า
+210	 inputs)	 ครั้ง)
+211	Stage 	ขั้นที่
+212	: 	:
+213	 / stage 	 / ขั้นที่
+214	 not analysed	 ยังไม่วิเคราะห์
+215	 / 	 /
+216	 / up to 64 combinations	 / สูงสุด 64 รูปแบบ
+217	Main path	เส้นทางหลัก
+218	 items / 	 รายการ /
+219	Special move	ท่าพิเศษ
+220	Rider Arts	ไรเดอร์อาร์ต
+221	Character-specific action	แอ็กชันเฉพาะตัวละคร
+222	No buttons	ไม่ระบุปุ่ม
+223	Input 0x	อินพุต 0x
+224	 / direction 0x	 / ทิศทาง 0x
+225	 / required 0x	 / จำเป็น 0x
+226	 / forbidden 0x	 / ห้าม 0x
+227	Frame unknown	ยังไม่ทราบเฟรม
+228	End	จบ
+229	Entry of another action (stopped here)	จุดเริ่มของแอ็กชันอื่น (หยุดที่นี่)
+230	Target unknown	ไม่ทราบปลายทาง
+231	Analysis limit	ถึงขีดจำกัดการวิเคราะห์
+232	Loop (repeats from here)	วนซ้ำ (ซ้ำจากตรงนี้)
+233	Joins a common path	รวมกับเส้นทางร่วม
+234	Script end / next action decided at run time	สคริปต์จบ / แอ็กชันถัดไปกำหนดตอนรันไทม์
+235	SEQ frame 	SEQ เฟรม
+236	 (+	 (+
+237	After waiting for the motion to end	หลังรอโมชันจบ
+238	:branch	:แยก
+239	:continue	:ต่อ
+240	 / branch or analysis limit reached	 / ถึงขีดจำกัดการแยกหรือการวิเคราะห์
+241	Attacks + combos	การโจมตี + คอมโบ
+242	Single attacks only	การโจมตีเดี่ยวเท่านั้น
+243	Combos only	คอมโบเท่านั้น
+244	Search (input, name)	ค้นหา (อินพุต, ชื่อท่า)
+245	Character moves and button combos	การควบคุมตัวละครและคอมโบกดรัว
+246	Common controls (Wiki, type A)	การควบคุมทั่วไป (Wiki, แบบ A)
+247	Action name (saved by the tool)	ชื่อแอ็กชัน (บันทึกในเครื่องมือ)
+248	Classic Controller	Classic Controller
+249	Nunchuk	นันชัก
+250	Conditions	เงื่อนไข
+251	Player 1, control type A. Nunchuk A (weak) is Classic Y. Classic A is the special move.\nCommon controls are a reference list. Check motions and SE in the character data list.	ผู้เล่น 1 แบบควบคุม A นันชัก A (เบา) คือ Y บน Classic ส่วน A บน Classic คือท่าพิเศษ\nการควบคุมทั่วไปเป็นรายการอ้างอิง ตรวจโมชันและ SE ได้ในรายการข้อมูลตัวละคร
+252	Source: Super Climax Heroes strategy wiki "Game system" (checked 2026-11-10)	ที่มา: วิกิแนวทางเล่น Super Climax Heroes "ระบบเกม" (ตรวจสอบ 2026-11-10)
+253	Save control names to the tool	บันทึกชื่อการควบคุมในเครื่องมือ
+254	Control and combo names saved to the tool.	บันทึกชื่อการควบคุมและคอมโบในเครื่องมือแล้ว
+255	Not analysed / none	ยังไม่วิเคราะห์ / ไม่มี
+256	candidates [	ตัวเลือก [
+257	 | 	 |
+258	 more candidates (below)	 ตัวเลือกเพิ่มเติม (ด้านล่าง)
+259	Entry	การเปิดตัว

@@ -33,7 +33,7 @@ $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework\v4.0.30319\csc.exe'
 $references = @('/r:System.Windows.Forms.dll','/r:System.Drawing.dll','/r:System.Core.dll',('/r:' + (Join-Path $dist 'BrawlLib.dll')),('/r:' + (Join-Path $dist 'BrawlCrate.exe')),('/r:' + (Join-Path $dist 'OpenTK.dll')))
 $sources = @('FpkArchive.cs','FpkNode.cs','TextureEditing.cs','MotProfiles.cs','DragonKnightBones.cs','MotMotion.cs','MotArchive.cs','MotionTimeline.cs','MotNode.cs','MotionWorkbench.cs','MotConverter.cs','MotEditorIntegration.cs','Host.cs','DesktopPin.cs') | ForEach-Object {Join-Path $root ('src\' + $_)}
 if ($Language -eq 'ja') {
-    $sources += @('WBinArchive.cs','WBinNode.cs','WBinEditor.cs','WBinUi.cs','WChr0Retarget.cs','WChr0Integration.cs','ScnCameraDocument.cs','ScnCameraIntegration.cs','ModelDisplayIntegration.cs','CombatData.cs','CombatWorkbench.cs','CombatLabels.cs','CombatMotionResolver.cs','CombatPreview.cs','SoundDocument.cs','SoundCatalog.cs','SoundWorkbench.cs','CommandDocument.cs','CommandCombos.cs','ControllerGuide.cs','CommandWorkbench.cs','CommandGuideUi.cs','CommandMotionTabs.cs','CommandSimpleView.cs','CommandSoundSync.cs','CommandMotionCatalog.cs','SuperMove.cs','SuperMoveWorkbench.cs','MotionSound.cs','ChrselDocument.cs','ChrselWorkbench.cs','ModelParts.cs') | ForEach-Object {Join-Path $root ('src\' + $_)}
+    $sources += @('WBinArchive.cs','WBinNode.cs','WBinEditor.cs','WBinUi.cs','WChr0Retarget.cs','WChr0Integration.cs','ScnCameraDocument.cs','ScnCameraIntegration.cs','ModelDisplayIntegration.cs','CombatData.cs','CombatWorkbench.cs','CombatLabels.cs','CombatMotionResolver.cs','CombatPreview.cs','SoundDocument.cs','SoundCatalog.cs','SoundWorkbench.cs','CommandDocument.cs','CommandCombos.cs','ControllerGuide.cs','CommandWorkbench.cs','CommandGuideUi.cs','CommandMotionTabs.cs','CommandSimpleView.cs','CommandSoundSync.cs','CommandMotionCatalog.cs','SuperMove.cs','SuperMoveWorkbench.cs','UiLocalization.cs','MenuOverflow.cs','MotionSound.cs','ChrselDocument.cs','ChrselWorkbench.cs','ModelParts.cs') | ForEach-Object {Join-Path $root ('src\' + $_)}
     $sources += Join-Path $root 'tests\WBinGuiSmoke.cs'
     $sources += Join-Path $root 'tests\WChr0GuiTest.cs'
     $sources += Join-Path $root 'tests\ScnCameraTests.cs'
@@ -45,6 +45,7 @@ if ($Language -eq 'ja') {
     $sources += Join-Path $root 'tests\CommandCloseTests.cs'
     $sources += Join-Path $root 'tests\ChrselGuiTests.cs'
     $sources += Join-Path $root 'tests\ModelPartsGuiTests.cs'
+    $sources += Join-Path $root 'tests\LanguageGuiTests.cs'
 }
 $languageArguments = @()
 if ($Language -eq 'th-TH') {
@@ -73,7 +74,14 @@ if ($Language -eq 'th-TH') {
 $icon = Join-Path $root 'assets\SCHtool.ico'
 $iconArguments = @()
 $profileResource = @('/resource:' + (Join-Path $root 'assets\MotProfiles.txt') + ',SCHtool.MotProfiles.txt')
-if ($Language -eq 'ja') {$profileResource += '/resource:' + (Join-Path $root 'assets\CombatNames.tsv') + ',SCHtool.CombatNames.tsv'}
+if ($Language -eq 'ja') {
+    $profileResource += '/resource:' + (Join-Path $root 'assets\CombatNames.tsv') + ',SCHtool.CombatNames.tsv'
+    # Display languages: rebuild the English / Thai catalogues; fails when a Japanese UI string has no translation.
+    & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $root 'localization\BuildCatalogs.ps1')
+    if ($LASTEXITCODE -ne 0) {throw 'Translation catalogue build failed'}
+    foreach ($lang in @('en','th')) {$profileResource += '/resource:' + (Join-Path $root ('localization\ui.' + $lang + '.json')) + ',SCHtool.ui.' + $lang + '.json'}
+    $profileResource += '/r:System.Web.Extensions.dll'
+}
 if (Test-Path -LiteralPath $icon) {
     $iconArguments = @(('/win32icon:' + $icon))
     Copy-Item -LiteralPath $icon -Destination $dist

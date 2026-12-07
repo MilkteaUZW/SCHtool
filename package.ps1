@@ -1,4 +1,4 @@
-﻿param([string]$ArchiveName = 'SCHtool-2.7.zip',[string]$RuntimeDirectory = 'dist-2.7')
+﻿param([string]$ArchiveName = 'SCHtool-2.8.zip',[string]$RuntimeDirectory = 'dist-2.8')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -10,7 +10,7 @@ try {
         $relative = $_.FullName.Substring($root.Length + 1)
         if ($RuntimeDirectory -ne 'dist') {if ($relative.StartsWith($RuntimeDirectory + '\')) {$relative = 'dist\' + $relative.Substring($RuntimeDirectory.Length + 1)} elseif ($relative.StartsWith('dist\')) {return $false}} 
         ($relative -match '^(dist|src|assets)\\' -and $relative -notmatch '^dist\\SCHtool-' -and $_.Name -notmatch '^SCHtool-(smoke|mot|error)' -and $_.Name -notmatch '^SCHtool\.(?!exe$).+\.exe$' -and $_.Name -notmatch '^(MotionProbe|PoseProbe|ChrProbe)\.exe$') -or
-        ($relative -match '^tests\\v2\.7-' -or $relative -in @('docs\CHRSEL-EDITOR.md','docs\MODEL-VIEWER-PARTS.md','docs\SUPER-MOVE-VIEWER.md','tests\ChrselTests.cs','tests\ChrselGuiTests.cs','tests\ModelPartsGuiTests.cs','tests\VerifyPackage27.ps1','tests\v2.7-package-results.json')) -or
+        ($relative -match '^tests\\v2\.[78]-' -or $relative -match '^localization\\(ui\.(en|th)\.json|tr-.*\.tsv|ui-strings-(old|new|snapshot)\.tsv|BuildCatalogs\.ps1|ExtractUiStrings\.ps1|th-TH\.json)$' -or $relative -in @('docs\CHRSEL-EDITOR.md','docs\MODEL-VIEWER-PARTS.md','docs\SUPER-MOVE-VIEWER.md','tests\ChrselTests.cs','tests\ChrselGuiTests.cs','tests\ModelPartsGuiTests.cs','tests\VerifyPackage27.ps1','tests\VerifyPackage28.ps1','tests\LanguageGuiTests.cs','tests\v2.7-package-results.json')) -or
         $relative -in @('README.md','LICENSE.txt','build.ps1','package.ps1','SCHtool.cmd','sd_1gou00.png',
             'docs\BrawlCrate-LICENSE.txt','docs\VERIFICATION.md','tests\Tests.cs','tests\Corpus.cs',
             'tests\v1.1-results.txt','tests\v1.1-ui-smoke.txt','tests\v1.1-ui-smoke.png',

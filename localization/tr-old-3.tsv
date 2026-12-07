@@ -1,0 +1,260 @@
+520	Enter hexadecimal in pairs of 2 digits.	โปรดใส่เลขฐานสิบหกทีละ 2 หลัก
+521	Select a TEX0 or an internal file that contains textures.	โปรดเลือก TEX0 หรือไฟล์ภายในที่มีเท็กซ์เจอร์
+522	SCHtool texture — 	SCHtool เท็กซ์เจอร์ —
+523	Save as PNG…	บันทึกเป็น PNG…
+524	Replace with PNG…	แทนที่ด้วย PNG…
+525	Show whole model	แสดงทั้งโมเดล
+526	The MOT/SCHM data range is invalid. offset=	ช่วงข้อมูล MOT/SCHM ไม่ถูกต้อง offset=
+527	The MOT header is invalid.	ส่วนหัว MOT ไม่ถูกต้อง
+528	The MOT motion ID range is invalid.	ช่วง ID โมชันของ MOT ไม่ถูกต้อง
+529	The MOT offset is invalid.	ออฟเซ็ตของ MOT ไม่ถูกต้อง
+530	An internal MOT position is invalid.	ตำแหน่งภายใน MOT ไม่ถูกต้อง
+531	The SCHM header is invalid.	ส่วนหัว SCHM ไม่ถูกต้อง
+532	An internal SCHM offset overlaps the header.	ออฟเซ็ตภายใน SCHM ซ้อนกับส่วนหัว
+533	Unsupported SCHM value format.	รูปแบบค่าของ SCHM ที่ไม่รองรับ
+534	Duplicate motion ID.	ID โมชันซ้ำ
+535	Motion ID must be 0 to 65535.	ID โมชันต้องอยู่ระหว่าง 0 ถึง 65535
+536	The MOT ID range exceeds what can be saved.	ช่วง ID ของ MOT เกินกว่าที่บันทึกได้
+537	No free motion ID.	ไม่มี ID โมชันว่าง
+538	Open the model Preview first, or use [Open model] in the editor.	โปรดเปิด Preview ของโมเดลก่อน หรือใช้ [เปิดโมเดล] ในหน้าแก้ไข
+539	Cannot load the model.	โหลดโมเดลไม่ได้
+540	No MDL0 model included.	ไม่มีโมเดล MDL0
+541	The model viewer did not finish initialising.	ตัวดูโมเดลเริ่มต้นไม่เสร็จ
+542	Select an MDL0 model.	โปรดเลือกโมเดล MDL0
+543	Load MOT…	โหลด MOT…
+544	Load MOT into the model editor	โหลด MOT เข้าตัวแก้ไขโมเดล
+545	MOT in FPK…	MOT ใน FPK…
+546	Auto detect / no format selected	ตรวจหาอัตโนมัติ / ยังไม่เลือกรูปแบบ
+547	SCHM / frame edit…	แก้ไข SCHM / เฟรม…
+548	Load a MOT first.	โปรดโหลด MOT ก่อน
+549	Play / pause	เล่น / หยุดชั่วคราว
+550	Loop	วนซ้ำ
+551	No MOT loaded	ยังไม่ได้โหลด MOT
+552	Select the MDL0 model to play first.	โปรดเลือกโมเดล MDL0 ที่จะเล่นก่อน
+553	The model changed. Select the target model and reload the MOT.	โมเดลเปลี่ยนไป โปรดเลือกโมเดลเป้าหมายแล้วโหลด MOT ใหม่
+554	Select the game format	โปรดเลือกรูปแบบเกม
+555	 / unsupported 	 / ไม่รองรับ
+556	Open an FPK that contains MOT in the main window.	โปรดเปิด FPK ที่มี MOT ในหน้าหลัก
+557	This FPK has no MOT.	FPK นี้ไม่มี MOT
+558	Select MOT in FPK	เลือก MOT ใน FPK
+559	Load	โหลด
+560	♪ Play synced sound	♪ เล่นเสียงแบบซิงก์
+561	Plays SE and voices in step with motions played from the command list	เล่น SE และเสียงพูดตามจังหวะโมชันที่เล่นจากรายการคำสั่ง
+562	Volume	ระดับเสียง
+563	(Playing a motion from the command list also plays its SE and voices)	(เมื่อเล่นโมชันจากรายการคำสั่ง SE และเสียงพูดจะดังด้วย)
+564	Sound off	ปิดเสียง
+565	Sound off / 	ปิดเสียง /
+566	SE/voice 	SE/เสียงพูด
+567	  not played (timing unknown, etc.) 	  ไม่เล่น (ไม่ทราบจังหวะ ฯลฯ)
+568	Translation (cm)	การเลื่อน (cm)
+569	Scale	มาตราส่วน
+570	Rotation (rad)	การหมุน (rad)
+571	Combined or unknown tracks cannot be frame-edited.	แทร็กแบบผสมหรือที่ไม่รู้จักแก้ไขเฟรมไม่ได้
+572	The same bone has duplicate tracks of the same kind.	กระดูกเดียวกันมีแทร็กชนิดเดียวกันซ้ำ
+573	SCHM with unknown sections cannot be frame-edited. Extracting and replacing unchanged is possible.	SCHM ที่มีส่วนที่ไม่รู้จักแก้ไขเฟรมไม่ได้ แต่แตกออกและแทนที่โดยไม่แก้ได้
+574	Tracks with unknown extra sections cannot be frame-edited.	แทร็กที่มีส่วนเพิ่มเติมที่ไม่รู้จักแก้ไขเฟรมไม่ได้
+575	Invalid event time.	เวลาอีเวนต์ไม่ถูกต้อง
+576	Exceeds the editable frame/track limit.	เกินขีดจำกัดเฟรม/แทร็กที่แก้ไขได้
+577	Invalid frame range.	ช่วงเฟรมไม่ถูกต้อง
+578	The last frame cannot be deleted.	ลบเฟรมสุดท้ายไม่ได้
+579	This SCHM's length cannot be changed because it has unknown time-linked sections.	เปลี่ยนความยาวของ SCHM นี้ไม่ได้เพราะมีส่วนที่ผูกกับเวลาที่ไม่รู้จัก
+580	Copy frames first.	โปรดคัดลอกเฟรมก่อน
+581	Frames of a different game format cannot be pasted directly. Check the formats of the source and destination.	วางเฟรมจากรูปแบบเกมอื่นโดยตรงไม่ได้ โปรดตรวจรูปแบบของต้นทางและปลายทาง
+582	Invalid paste position.	ตำแหน่งวางไม่ถูกต้อง
+583	Invalid number.	ตัวเลขไม่ถูกต้อง
+584	Speed must be 0.01 to 100.	ความเร็วต้องอยู่ระหว่าง 0.01 ถึง 100
+585	Speed cannot be changed because of unknown time-linked sections.	เปลี่ยนความเร็วไม่ได้เพราะมีส่วนที่ผูกกับเวลาที่ไม่รู้จัก
+586	The bone ID/type is invalid or already exists.	ID/ชนิดกระดูกไม่ถูกต้องหรือมีอยู่แล้ว
+587	The number of event keys exceeds the MOT limit.	จำนวนคีย์อีเวนต์เกินขีดจำกัดของ MOT
+588	The number of tracks exceeds the MOT limit.	จำนวนแทร็กเกินขีดจำกัดของ MOT
+589	The event value format does not match.	รูปแบบค่าอีเวนต์ไม่ตรงกัน
+590	Invalid frame count.	จำนวนเฟรมไม่ถูกต้อง
+591	Apply to the source tree	นำไปใช้กับโครงสร้างต้นฉบับ
+592	SCHtool — MOT / SCHM motion edit — 	SCHtool — แก้ไขโมชัน MOT / SCHM —
+593	Game format (interpretation)	รูปแบบเกม (การตีความ)
+594	Save MOT…	บันทึก MOT…
+595	Save selected SCHM…	บันทึก SCHM ที่เลือก…
+596	Extract all SCHM…	แตก SCHM ทั้งหมด…
+597	Connect to viewer	เชื่อมกับตัวดู
+598	Open the model Preview.	โปรดเปิด Preview ของโมเดล
+599	Place next to the viewer	วางข้างตัวดู
+600	Add SCHM…	เพิ่ม SCHM…
+601	New	ใหม่
+602	Duplicate	ทำสำเนา
+603	Delete	ลบ
+604	Change ID	เปลี่ยน ID
+605	Replace…	แทนที่…
+606	Current frame	เฟรมปัจจุบัน
+607	Range	ช่วง
+608	–	–
+609	Start = current	เริ่ม = ปัจจุบัน
+610	End = current	จบ = ปัจจุบัน
+611	Copy	คัดลอก
+612	Cut	ตัด
+613	Insert paste	วางแบบแทรก
+614	Overwrite paste	วางแบบเขียนทับ
+615	Paste at end	วางต่อท้าย
+616	Redo	ทำซ้ำ
+617	Preview speed ×	ความเร็วตอนดู ×
+618	Capture viewer pose	เก็บท่าจากตัวดู
+619	Add track	เพิ่มแทร็ก
+620	Saved motion speed ×	ความเร็วโมชันที่บันทึก ×
+621	Apply to selection	ใช้กับช่วงที่เลือก
+622	Apply to all	ใช้กับทั้งหมด
+623	Bone ID / name	ID / ชื่อกระดูก
+624	Enter a finite number.	โปรดใส่ตัวเลขที่มีค่าจำกัด
+625	Check the number input.	โปรดตรวจตัวเลขที่ใส่
+626	There are unsaved motion edits. Close and discard them?	มีการแก้ไขโมชันที่ยังไม่บันทึก ปิดและละทิ้งหรือไม่?
+627	SCHtool motion edit	SCHtool แก้ไขโมชัน
+628	Select an SCHM.	โปรดเลือก SCHM
+629	Select the game format. The MOT structure alone cannot tell the two games apart.	โปรดเลือกรูปแบบเกม โครงสร้าง MOT อย่างเดียวแยกสองเกมไม่ได้
+630	Translation cm	การเลื่อน cm
+631	Rotation rad	การหมุน rad
+632	 frames / 	 เฟรม /
+633	 s / 	 วินาที /
+634	 tracks. Rotation in radians. Ctrl+C/X/V, Ctrl+Shift+V = overwrite, Ctrl+Z/Y.	 แทร็ก การหมุนเป็นเรเดียน Ctrl+C/X/V, Ctrl+Shift+V = เขียนทับ, Ctrl+Z/Y
+635	Add an SCHM or create a new motion.	โปรดเพิ่ม SCHM หรือสร้างโมชันใหม่
+636	 SCHM can still be saved and replaced.	 ยังบันทึกและแทนที่ SCHM ได้
+637	Select the game format.	โปรดเลือกรูปแบบเกม
+638	This SCHM has no tracks for the connected model. Values can still be edited and saved.	SCHM นี้ไม่มีแทร็กที่ตรงกับโมเดลที่เชื่อมอยู่ ยังแก้ค่าและบันทึกได้
+639	Connect a viewer.	โปรดเชื่อมตัวดู
+640	Model (*.brres;*.mdl0;*.fpk)|*.brres;*.mdl0;*.fpk|All files|*.*	โมเดล (*.brres;*.mdl0;*.fpk)|*.brres;*.mdl0;*.fpk|ไฟล์ทั้งหมด|*.*
+641	Open a model or connect to an existing viewer.	โปรดเปิดโมเดลหรือเชื่อมกับตัวดูที่มีอยู่
+642	Frames copied.	คัดลอกเฟรมแล้ว
+643	Bone ID (decimal)	ID กระดูก (ฐานสิบ)
+644	Track type	ชนิดแทร็ก
+645	Translation (cm)	การเลื่อน (cm)
+646	Rotation (rad)	การหมุน (rad)
+647	Add	เพิ่ม
+648	Frame count of the new SCHM (60 FPS)	จำนวนเฟรมของ SCHM ใหม่ (60 FPS)
+649	Motion ID (decimal)	ID โมชัน (ฐานสิบ)
+650	Duplicate ID.	ID ซ้ำ
+651	The source SCHM to add has a different game format.	SCHM ต้นทางที่จะเพิ่มมีรูปแบบเกมต่างกัน
+652	The replacement SCHM has a different game format.	SCHM ที่ใช้แทนที่มีรูปแบบเกมต่างกัน
+653	Save MOT — 	บันทึก MOT —
+654	 MOT saved: 	 บันทึก MOT แล้ว:
+655	Save SCHM — 	บันทึก SCHM —
+656	 SCHM saved: 	 บันทึก SCHM แล้ว:
+657	SCHM extract destination — 	ปลายทางแตก SCHM —
+658	An SCHM with the same name exists: 	มี SCHM ชื่อเดียวกันอยู่แล้ว:
+659	 SCHM saved.	 SCHM ที่บันทึกแล้ว
+660	The MOT data range is invalid. offset=	ช่วงข้อมูล MOT ไม่ถูกต้อง offset=
+661	The MOT offset is invalid.	ออฟเซ็ตของ MOT ไม่ถูกต้อง
+662	The MOT contains invalid numbers.	MOT มีตัวเลขที่ไม่ถูกต้อง
+663	Empty MOT. This entry holds no motions.	MOT ว่าง รายการนี้ไม่มีโมชัน
+664	This is not a supported Wii MOT.	นี่ไม่ใช่ MOT ของ Wii ที่รองรับ
+665	A motion header in the MOT is invalid.	ส่วนหัวโมชันใน MOT ไม่ถูกต้อง
+666	The MOT playback length is out of range.	ความยาวการเล่นของ MOT อยู่นอกช่วง
+667	Unsupported MOT coordinate format: 0x	รูปแบบพิกัด MOT ที่ไม่รองรับ: 0x
+668	Invalid MOT key time.	เวลาคีย์ของ MOT ไม่ถูกต้อง
+669	No playable motion in the MOT.	ไม่มีโมชันที่เล่นได้ใน MOT
+670	Only SCHM can be added inside a MOT.	เพิ่มได้เฉพาะ SCHM ภายใน MOT
+671	Super Climax Heroes	Super Climax Heroes
+672	Undetermined (select a format)	ยังไม่ระบุ (เลือกรูปแบบ)
+673	Cannot determine the MOT game format. Choose [Super Climax Heroes] or [Dragon Knight].	ระบุรูปแบบเกมของ MOT ไม่ได้ โปรดเลือก [Super Climax Heroes] หรือ [Dragon Knight]
+674	The SCN0 data is invalid.	ข้อมูล SCN0 ไม่ถูกต้อง
+675	Select a camera.	โปรดเลือกกล้อง
+676	Camera values must be 15 finite numbers.	ค่ากล้องต้องเป็นตัวเลขที่มีค่าจำกัด 15 ค่า
+677	Aspect, Near and Height must be positive, Far greater than Near, and FOV greater than 0 and less than 180.	Aspect, Near และ Height ต้องเป็นบวก Far ต้องมากกว่า Near และ FOV ต้องมากกว่า 0 และน้อยกว่า 180
+678	Invalid key or tangent.	คีย์หรือแทนเจนต์ไม่ถูกต้อง
+679	Frame count must be 1 to 36001.	จำนวนเฟรมต้องอยู่ระหว่าง 1 ถึง 36001
+680	Validation failed when saving the SCN0.	การตรวจสอบตอนบันทึก SCN0 ล้มเหลว
+681	Open the model viewer first.	โปรดเปิดตัวดูโมเดลก่อน
+682	Follow SCN0 camera	ติดตามกล้อง SCN0
+683	SCN0 camera — frame edit and motion playback	กล้อง SCN0 — แก้ไขเฟรมและเล่นโมชัน
+684	SCN0 in the open FPK…	SCN0 ใน FPK ที่เปิดอยู่…
+685	Open FPK / SCN0…	เปิด FPK / SCN0…
+686	Frame (1-based)	เฟรม (เริ่มที่ 1)
+687	Play together / pause	เล่นพร้อมกัน / หยุดชั่วคราว
+688	Stop / to start	หยุด / กลับไปต้น
+689	Speed	ความเร็ว
+690	Load MOT / SCHM…	โหลด MOT / SCHM…
+691	SCN0 frame count	จำนวนเฟรม SCN0
+692	Change length	เปลี่ยนความยาว
+693	Apply mode	ใช้รูปแบบ
+694	Apply to this frame	ใช้กับเฟรมนี้
+695	Copy frame	คัดลอกเฟรม
+696	Paste frame	วางเฟรม
+697	Save as SCN0…	บันทึกเป็น SCN0…
+698	Save as FPK…	บันทึกเป็น FPK…
+699	Item	รายการ
+700	Value	ค่า
+701	Key on this frame	คีย์ในเฟรมนี้
+702	Tangent (interpolation)	แทนเจนต์ (การประมาณค่า)
+703	Load an SCN0 first.	โปรดโหลด SCN0 ก่อน
+704	Confirm the edited values with [Apply to this frame].	โปรดยืนยันค่าที่แก้ด้วย [ใช้กับเฟรมนี้]
+705	Save the camera changes to the SCN0?	บันทึกการเปลี่ยนแปลงกล้องลง SCN0 หรือไม่?
+706	SCN0 changes	การเปลี่ยนแปลง SCN0
+707	No SCN0.	ไม่มี SCN0
+708	This SCN0 has no camera.	SCN0 นี้ไม่มีกล้อง
+709	This file has no SCN0 with a camera.	ไฟล์นี้ไม่มี SCN0 ที่มีกล้อง
+710	Select SCN0 in FPK	เลือก SCN0 ใน FPK
+711	Changed / 	มีการเปลี่ยนแปลง /
+712	 / camera 	 / กล้อง
+713	 / edit frame 	 / เฟรมที่แก้
+714	 / short cameras hold their last frame	 / กล้องที่สั้นกว่าจะค้างเฟรมสุดท้าย
+715	The source was closed. Save as SCN0.	ต้นฉบับถูกปิดแล้ว โปรดบันทึกเป็น SCN0
+716	The source SCN0 was changed in another window. Reopen it or save separately as SCN0.	SCN0 ต้นฉบับถูกแก้ในหน้าต่างอื่น โปรดเปิดใหม่หรือบันทึกแยกเป็น SCN0
+717	When loaded from an external file, use [Save as FPK…] or [Save as SCN0…].	เมื่อโหลดจากไฟล์ภายนอก โปรดใช้ [บันทึกเป็น FPK…] หรือ [บันทึกเป็น SCN0…]
+718	Applied to the source tree. Save the FPK in the main window.	นำไปใช้กับโครงสร้างต้นฉบับแล้ว โปรดบันทึก FPK ในหน้าหลัก
+719	Available when the source is an FPK.	ใช้ได้เมื่อต้นฉบับเป็น FPK
+720	Save under a file name other than the source FPK. The same FPK can be saved in the main window after [Apply to the source FPK].	โปรดบันทึกเป็นชื่อไฟล์อื่นที่ไม่ใช่ FPK ต้นฉบับ FPK เดิมบันทึกได้ในหน้าหลักหลัง [นำไปใช้กับ FPK ต้นฉบับ]
+721	The SCN0 position in the FPK changed.	ตำแหน่ง SCN0 ใน FPK เปลี่ยนไป
+722	This is not a BRSAR.	นี่ไม่ใช่ BRSAR
+723	Cannot locate the BRSAR sound reference.	ระบุตำแหน่งการอ้างอิงเสียงของ BRSAR ไม่ได้
+724	Duplicate sound ID in the BRSAR.	ID เสียงใน BRSAR ซ้ำ
+725	Select an item that refers to an external BRSTM.	โปรดเลือกรายการที่อ้างอิง BRSTM ภายนอก
+726	Select a BRSTM.	โปรดเลือก BRSTM
+727	The BRSAR items do not match.	รายการ BRSAR ไม่ตรงกัน
+728	Select a WAVE or STRM.	โปรดเลือก WAVE หรือ STRM
+729	Save under another name to protect the original BRSAR.	โปรดบันทึกเป็นชื่ออื่นเพื่อป้องกัน BRSAR ต้นฉบับ
+730	Cannot verify the BRSAR to save.	ตรวจสอบ BRSAR ที่จะบันทึกไม่ได้
+731	This is not a supported SEQ.	นี่ไม่ใช่ SEQ ที่รองรับ
+732	After waiting for the motion to end (candidate)	หลังรอโมชันจบ (ตัวเลือก)
+733	SEQ frame 	SEQ เฟรม
+734	The SE settings do not match.	ค่า SE ไม่ตรงกัน
+735	Dynamic settings cannot be changed directly.	ค่าแบบไดนามิกแก้ไขโดยตรงไม่ได้
+736	Check the sound ID or the character base ID.	โปรดตรวจ ID เสียงหรือ ID ฐานของตัวละคร
+737	Dynamic settings (commands whose ID is computed at run time) cannot be muted.	ค่าแบบไดนามิก (คำสั่งที่คำนวณ ID ตอนรันไทม์) ปิดเสียงไม่ได้
+738	Sound ID out of range: 	ID เสียงอยู่นอกช่วง:
+739	SE / Sound	SE / เสียง
+740	Open SE list and playback settings…	เปิดรายการ SE และการตั้งค่าการเล่น…
+741	SCHtool — SE list and playback settings	SCHtool — รายการ SE และการตั้งค่าการเล่น
+742	Open BRSAR…	เปิด BRSAR…
+743	Save BRSAR as…	บันทึก BRSAR เป็น…
+744	Character / SEQ playback settings	การตั้งค่าการเล่นของตัวละคร / SEQ
+745	Character base ID	ID ฐานของตัวละคร
+746	Base ID auto	ID ฐานอัตโนมัติ
+747	Change selected SE…	เปลี่ยน SE ที่เลือก…
+748	Mute selected rows (silent on the console)	ปิดเสียงแถวที่เลือก (ไม่ดังบนเครื่องจริง)
+749	Unmute	ยกเลิกการปิดเสียง
+750	Used in (candidate)	ใช้ในฉาก (ตัวเลือก)
+751	Playback timing	จังหวะการเล่น
+752	Sound ID	ID เสียง
+753	BRSAR registered name	ชื่อที่ลงทะเบียนใน BRSAR
+754	SE display name	ชื่อ SE ที่แสดง
+755	Specification	วิธีระบุ
+756	System / common SE	SE ระบบ / ทั่วไป
+757	All BRSAR sounds	เสียงทั้งหมดใน BRSAR
+758	BRSAR registered name (fixed)	ชื่อที่ลงทะเบียนใน BRSAR (คงที่)
+759	SE display name (saved by the tool)	ชื่อ SE ที่แสดง (บันทึกในเครื่องมือ)
+760	Registered source	แหล่งเสียงที่ลงทะเบียน
+761	Manual BRSTM setting	การตั้ง BRSTM เอง
+762	Use / SEQ reference (candidate)	การใช้งาน / การอ้างอิง SEQ (ตัวเลือก)
+763	ID / registered name / display name	ID / ชื่อที่ลงทะเบียน / ชื่อที่แสดง
+764	WAVE (embedded)	WAVE (ฝังในไฟล์)
+765	STRM (external)	STRM (ภายนอก)
+766	Change the source of the selected ID to another SE…	เปลี่ยนแหล่งเสียงของ ID ที่เลือกเป็น SE อื่น…
+767	Edit and save SE display name…	แก้ไขและบันทึกชื่อ SE ที่แสดง…
+768	Save display name edits	บันทึกการแก้ชื่อที่แสดง
+769	Preview selected item	ฟังรายการที่เลือก
+770	Stop	หยุด
+771	Specify external BRSTM…	ระบุ BRSTM ภายนอก…
+772	Clear BRSTM setting	ล้างการตั้ง BRSTM
+773	Load a BRSAR first.	โปรดโหลด BRSAR ก่อน
+774	Load an FPK or SEQ.	โปรดโหลด FPK หรือ SEQ
+775	Discard unsaved SE assignments / source changes? Names and BRSTM settings are already saved.	ละทิ้งการกำหนด SE / การเปลี่ยนแหล่งเสียงที่ยังไม่บันทึกหรือไม่? ชื่อและการตั้ง BRSTM บันทึกไว้แล้ว
+776	The game folder of the opened FPK	โฟลเดอร์เกมเดียวกับ FPK ที่เปิด
+777	The BRSAR used last time	BRSAR ที่ใช้ครั้งก่อน
+778	BRSAR not found. Specify it once with [Open BRSAR…] and it will load automatically next time.	ไม่พบ BRSAR ระบุครั้งเดียวด้วย [เปิด BRSAR…] แล้วครั้งต่อไปจะโหลดอัตโนมัติ
+779	Specify the location of the game's sound/0000.brsar once. It will load automatically from next time.	โปรดระบุตำแหน่ง sound/0000.brsar ของเกมเพียงครั้งเดียว ครั้งต่อไปจะโหลดอัตโนมัติ
